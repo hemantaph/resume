@@ -1,0 +1,52 @@
+\documentclass[12pt]{article}
+\newcommand{\documenttype}{Document}
+\usepackage[a4paper,margin=0.85in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
+\definecolor{accent}{HTML}{315B8A}
+\definecolor{link}{HTML}{5B4F7A}
+\hypersetup{colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,pdfauthor={Phurailatpam Hemantakumar}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+\setlist[itemize]{leftmargin=16pt,itemsep=2pt,topsep=3pt,parsep=0pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}\fancyhead[R]{\small\documenttype}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\firstheading}[2]{\thispagestyle{plain}{\LARGE\bfseries\color{accent}#1}\par\vspace{3pt}{#2}\par\vspace{4pt}{\color{accent}\hrule}\vspace{8pt}}
+\newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}#1&#2\end{tabularx}\par}
+\newcommand{\contact}{\href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\quad|\quad +852 9867 8178\quad|\quad\href{https://hemantaph.com}{hemantaph.com}\\Department of Physics, The Chinese University of Hong Kong}
+\renewcommand{\documenttype}{Research statement}
+\hypersetup{pdftitle={Research statement | UCD EMRIWaveforms}}
+\setlength{\parskip}{5pt}
+\begin{document}
+\firstheading{Research statement}{\href{https://hemantaph.com}{Phurailatpam Hemantakumar}\quad|\quad EMRIWaveforms, University College Dublin}
+
+My research focuses on post-Newtonian (PN) waveform modelling and Bayesian parameter estimation for eccentric compact-binary inspirals. I am interested in how accurately we can measure residual orbital eccentricity from gravitational-wave (GW) observations, and how approximations in the waveform affect the inferred binary parameters.
+
+\section*{Eccentric waveform modelling and data analysis}
+In our earlier work on Fourier-domain templates for moderately eccentric binaries, I contributed to the waveform calculations (\href{https://doi.org/10.1103/PhysRevD.99.124008}{Tiwari et al., 2019}). With Achamveedu Gopakumar, Maria Haney, Tjonnie Li, and Srishti Tiwari, we subsequently developed \texttt{TaylorF2Ecck} (\href{https://doi.org/10.1103/94fx-wnjx}{Phurailatpam et al., 2026}). This analytical frequency domain inspiral approximant describes nonspinning compact binaries with low eccentricity ($e_0<0.1$, defined at $20~\mathrm{Hz}$). It extends \texttt{TaylorF2} by consistently including all leading order $e_0$ contributions from orbital dynamics, periastron advance, and GW emission, in the phase up to 3PN order and in amplitude at quadrupolar order.
+
+I implemented \texttt{TaylorF2Ecck} in C in a \href{https://git.ligo.org/hemantakumar.phurailatpam/lalsuite}{\texttt{LALSuite} fork} and performed Bayesian analyses of GW170817 and GW190425 and \href{https://github.com/hemantaph/TaylorF2Ecck}{injection studies}. The 90\% credible upper limits on eccentricity at 20~Hz were 0.016 for GW170817 and 0.023 for GW190425. We found no evidence for measurable eccentricity or detectable effects of periastron advance and additional harmonics in these events. The injection studies established regimes in which these effects become distinguishable. We also found that insufficient PN phasing accuracy can bias the mass ratio posterior.
+
+\textbf{Line-of-sight acceleration.} With Lalit Pathak and Achamveedu Gopakumar, we investigated the degeneracy between residual orbital eccentricity and line-of-sight acceleration (LOSA) induced by a possible massive companion in GW190814 (\href{https://doi.org/10.3847/1538-4357/ae9cae}{Pathak et al., 2026}). My contributions included match tests, parameter estimation and interpretation. Using 32 seconds of data and \texttt{IMRPhenomXPHM} augmented with leading order LOSA and eccentricity corrections, we found a strong degeneracy between their effects on the inspiral phase, but no significant Bayesian evidence for either relative to the baseline model.
+
+\section*{GW population simulations and detectability}
+I lead the development and maintenance of \href{https://ler.hemantaph.com/}{\texttt{ler}}, a Monte Carlo framework for strongly lensed and unlensed GW populations and detectable event rates (\href{https://arxiv.org/abs/2407.07526}{Phurailatpam et al., 2026}). These statistics have been applied to validation of O3 lensing candidates (\href{https://arxiv.org/abs/2306.03827}{Janquart et al., 2023}), searches for subthreshold lensed counterparts (\href{https://arxiv.org/abs/2403.16532}{Ng et al., 2025}), and the rate and time delay terms entering Bayesian lensing posterior odds (\href{https://arxiv.org/abs/2510.15463}{Hannuksela et al., 2026}).
+
+With Otto Akseli Hannuksela, I lead development of \href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}} (\href{https://arxiv.org/abs/2412.09888}{Phurailatpam and Hannuksela, 2024}). The Python package uses partial scaling interpolation and parallel processing of noise-weighted inner products to calculate signal-to-noise ratios, along with neural network methods to estimate detectability.
+
+\newpage
+\section*{Research plans at UCD}
+I would like to contribute to waveform implementation and validation in Barry Wardell's \href{https://hyperspace.uni-frankfurt.de/2026/10/23/erc-funded-postdoctoral-positions/}{EMRIWaveforms project} on small-mass-ratio binaries. My experience is in PN modelling of eccentric inspirals in the ground-based detector band. Where a small-mass-ratio waveform and a PN calculation are both applicable, I would compare the phase and harmonic content in the weak-field, low-eccentricity regime. I would use injection studies to assess how waveform approximations affect the recovery of eccentricity and the component masses.
+
+\textbf{Eccentric waveforms.} Shri Krishna Anand and Basundhara Ghosh, guided by Achamveedu Gopakumar, are incorporating spin effects into the eccentric waveform prescription, targeting 3PN phasing through $\mathcal{O}(e_0^6)$ and 1PN amplitudes through $\mathcal{O}(e_0^5)$. I plan to contribute to implementing and validating these extensions using analytical checks, comparisons with independent models, and injection studies, and to pursue official \texttt{LALSuite} integration.
+
+One question from our analysis of GW170817 and GW190425 is how accurately the inspiral phase must be modelled to recover the mass ratio reliably. Further work will target eccentric phasing through at least 3.5PN order. With the extended waveform, I would use injections to examine how the recovered mass ratio and eccentricity change with the PN order retained in the phase.
+
+\textbf{Line-of-sight acceleration.} With Lalit Pathak and Achamveedu Gopakumar, I plan to extend our GW190814 analysis to more events using higher-order eccentric corrections and a more general treatment of time-dependent source acceleration, such as that of \href{https://arxiv.org/abs/2604.00253}{Zhao et al. (2026)}. Joint inference and injection studies will assess how well eccentricity and acceleration can be distinguished and how waveform assumptions affect the results.
+
+\section*{Existing LVK/GRASP commitments}
+I am a member of the LIGO Scientific Collaboration and will continue the work I have pledged through GRASP. Eccentric waveform development and implementation are among my planned GRASP activities.
+
+My commitments include continued leadership and support of \texttt{ler} and \texttt{gwsnr}, including \texttt{ler} work weighted for ISR towards GWTC-6 and GWTC-7. For \texttt{ler}, I will provide updated rates and population priors for lensing analyses, including forecasts for four images and sources near caustics. For \texttt{gwsnr}, I will compare detection-probability estimates with injection recoveries to calibrate the sensitivity, extend waveform support and improve computational performance.
+\end{document}
