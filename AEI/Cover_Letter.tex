@@ -1,0 +1,49 @@
+\documentclass[11pt]{article}
+\newcommand{\documenttype}{Cover letter}
+
+\usepackage[a4paper,hmargin=0.83in,vmargin=0.76in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext,newtxmath,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
+\definecolor{accent}{HTML}{315B8A}
+\definecolor{link}{HTML}{5B4F7A}
+\hypersetup{colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,pdfauthor={Phurailatpam Hemantakumar}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+\setlist[enumerate]{leftmargin=19pt,itemsep=5pt,topsep=3pt,parsep=0pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}\fancyhead[R]{\small\documenttype}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\firstheading}[2]{\thispagestyle{plain}{\LARGE\bfseries\color{accent} #1}\par\vspace{3pt}{#2}\par\vspace{4pt}{\color{accent}\hrule}\vspace{7pt}}
+\newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}#1 & #2\end{tabularx}\par}
+\newcommand{\contact}{\href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\quad |\quad \href{https://hemantaph.com/}{hemantaph.com}\\Department of Physics, The Chinese University of Hong Kong\\Member, LIGO Scientific Collaboration (LSC)\quad |\quad \href{https://github.com/hemantaph}{GitHub}\quad |\quad \href{https://orcid.org/0000-0002-0471-3724}{ORCID}}
+\newcommand{\pub}[3]{\item #1. \href{#2}{[Publication]}\if\relax\detokenize{#3}\relax\else\\\emph{Contribution:} #3\fi}
+\raggedbottom
+
+\setlength{\parskip}{4pt}
+\begin{document}
+\firstheading{Phurailatpam Hemantakumar}{\contact}
+11 December 2026
+
+Postdoctoral Search Committee\\
+Computational Relativistic Astrophysics Division\\
+Max Planck Institute for Gravitational Physics (Albert Einstein Institute), Potsdam
+
+Dear Prof. Shibata and Members of the Search Committee,
+
+I am applying for a postdoctoral position in the Computational Relativistic Astrophysics division. I have completed my PhD research, examination, and all other programme requirements in Physics at The Chinese University of Hong Kong under the supervision of Otto Akseli Hannuksela. The formal award of my degree is expected on 31 March 2027. My research focuses on eccentric gravitational-wave (GW) waveform modelling and Bayesian data analysis, GW lensing statistics, compact-binary populations, and multimessenger astronomy.
+
+Residual orbital eccentricity probes compact binary formation channels. With Achamveedu Gopakumar, Maria Haney, Tjonnie Li and Srishti Tiwari, we developed \href{https://doi.org/10.1103/94fx-wnjx}{\texttt{TaylorF2Ecck}}, an analytical frequency-domain inspiral approximant for nonspinning compact binaries with low eccentricity, including periastron advance and phasing through 3PN order. I implemented the approximant in C within a \texttt{LALSuite} fork and performed Bayesian analyses of GW170817 and GW190425 and injection studies. With Lalit Pathak and Achamveedu Gopakumar, we also investigated the degeneracy between orbital eccentricity and line-of-sight acceleration in GW190814.
+
+Lensed short GRBs can guide searches for GW counterparts below standard detection thresholds. With Anupreeta More, we developed forecasts for the detectability of GW counterparts to strongly lensed short gamma-ray bursts (GRBs) and of GRB counterparts to strongly lensed binary neutron star (BNS) GW signals (\href{https://doi.org/10.1098/rsta.2024.0127}{More and Phurailatpam, 2025}). With Otto Akseli Hannuksela, Albert Kong and other collaborators, we searched for strongly lensed pairs among 319 Fermi/GBM short GRBs, combining sky localisation, time delays and light-curve Bayes factors with lensing population statistics.
+
+I lead the development and maintenance of \href{https://ler.hemantaph.com/}{\texttt{ler}}, a Monte Carlo framework for simulating detectable strongly lensed and unlensed GW populations, and \href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}}, a package for efficient signal-to-noise ratio and probability of detection ($p_{\rm det}$) calculations. My contributions include population modelling, numerical integration, detector-selection effects, uncertainty propagation and computational optimisation using Numba, JAX and MLX.
+
+The division studies neutron star and black hole--neutron star mergers and their multimessenger counterparts. My experience in analytical GW waveform modelling, Bayesian data analysis of inspiral-dominated events, and GW--GRB population simulations and detectability forecasts is relevant to these research areas. I would welcome discussions with the division about how my existing work and methods could contribute to its research programme. My research statement describes my ongoing and proposed research.
+
+I intend to continue my existing LVK/GRASP commitments, including leadership and development of \texttt{ler} towards GWTC-6 and GWTC-7 and support of \texttt{gwsnr}, coordinating these activities with the division's research. I have mentored undergraduate and graduate researchers and conducted scientific Python and GW data-analysis workshops.
+
+Thank you for considering my application.
+
+Sincerely,\\
+Phurailatpam Hemantakumar
+\end{document}

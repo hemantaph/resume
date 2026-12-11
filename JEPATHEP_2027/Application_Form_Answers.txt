@@ -1,0 +1,50 @@
+JEPATHEP 2027 — AcademicJobsOnline #32558
+Deadline: 16 December 2026, 23:59 CET
+
+PERSONAL INFORMATION
+First name: Hemantakumar
+Last name: Phurailatpam (match passport/AJO)
+Gender: Male, if correct
+Date of birth: 29/04/1995
+Email: hemantaph@link.cuhk.edu.hk
+Nationality: Indian
+Second nationality: No, if correct
+PhD commencement: August 2020 (exact day to verify)
+PhD defence: 30/08/2026 (date previously supplied by applicant; verify against official record)
+PhD institution: The Chinese University of Hong Kong
+Joint PhD institution: leave blank (if not a joint PhD)
+Programme requirements completed: November 2026
+Formal degree award expected: 31/03/2027
+Career interruption: answer Yes only if academic/research activity was actually interrupted; provide factual duration if applicable. Otherwise No.
+
+REFEREES (exactly three; select the matching three existing AJO records)
+1. Otto Akseli Hannuksela
+2. Achamveedu Gopakumar
+3. Tjonnie Guang Feng Li
+Use the registered AJO email addresses in your screenshot. Request letters through the green arrow beside each name if required; do not duplicate a valid existing request or letter. The form does not automatically send a new request on submission.
+
+INSTITUTE PREFERENCES (suggested)
+1. Dublin University College
+2. Copenhagen NBI
+3. Saclay (IPhT)
+4. APC Paris
+5. Barcelona ICCUB
+Consider other institutes: Yes
+
+PUBLICATION COUNTS (repository snapshot, not live INSPIRE audit)
+Refereed research articles excluding conference proceedings: 60 (12 non-LVK + 48 LVK)
+Conference proceedings contributed to: 2 (one published, one submitted; use 1 if counting only published proceedings)
+arXiv papers: 79 (15 non-LVK + 64 LVK, including preprints and papers also counted above)
+The 2012 nonfiction book is listed separately and is not included in the research-article count. The GWSNR preprint and Cosmic Explorer white paper are not counted as refereed articles. Check for newly published papers since the LVK list dated 15 November 2026.
+INSPIRE: search your name under Authors and copy the actual profile URL after verifying it. No author ID was verified.
+
+RESEARCH TOPICS (suggested based on advertised categories, actual dropdown not accessible)
+1. Black holes
+2. Cosmology and de Sitter (only if comfortable with the broad cosmology category; no de Sitter work claimed)
+3–5. Leave blank. If a more specific gravitational-wave/classical-gravity category exists, prioritise it.
+
+UPLOADS
+CV.pdf
+Research_Statement.pdf (3 pages, no separate reference section; citations linked inline)
+Publication_List.pdf (includes link to LVK collaboration list)
+Exactly three references must be submitted directly by the selected referees through AJO. No cover letter required.

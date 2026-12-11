@@ -1,0 +1,47 @@
+\documentclass[11pt]{article}
+\newcommand{\documenttype}{Cover letter}
+
+\usepackage[a4paper,hmargin=0.83in,vmargin=0.76in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext,newtxmath,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
+\definecolor{accent}{HTML}{315B8A}
+\definecolor{link}{HTML}{5B4F7A}
+\hypersetup{colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,pdfauthor={Phurailatpam Hemantakumar}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+\setlist[enumerate]{leftmargin=19pt,itemsep=5pt,topsep=3pt,parsep=0pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}\fancyhead[R]{\small\documenttype}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\firstheading}[2]{\thispagestyle{plain}{\LARGE\bfseries\color{accent} #1}\par\vspace{3pt}{#2}\par\vspace{4pt}{\color{accent}\hrule}\vspace{7pt}}
+\newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}#1 & #2\end{tabularx}\par}
+\newcommand{\contact}{\href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\quad |\quad \href{https://hemantaph.com/}{hemantaph.com}\\Department of Physics, The Chinese University of Hong Kong\\Member, LIGO Scientific Collaboration (LSC)\quad |\quad \href{https://github.com/hemantaph}{GitHub}\quad |\quad \href{https://orcid.org/0000-0002-0471-3724}{ORCID}}
+\newcommand{\pub}[3]{\item #1. \href{#2}{[Publication]}\if\relax\detokenize{#3}\relax\else\\\emph{Contribution:} #3\fi}
+\raggedbottom
+
+\setlength{\parskip}{5pt}
+
+\begin{document}
+\firstheading{Phurailatpam Hemantakumar}{\contact}
+11 December 2026
+
+Prof. Alvin Chua and Members of the Search Committee\\
+Department of Physics, National University of Singapore
+
+Dear Prof. Chua and Members of the Search Committee,
+
+I am applying for the postdoctoral research fellowship in gravitational-wave (GW) modelling and analysis at the National University of Singapore. I have completed my PhD research, examination, and all other programme requirements in Physics at The Chinese University of Hong Kong under the supervision of Otto Akseli Hannuksela. The formal award of my degree is expected on 31 March 2027. My research focuses on eccentric waveform modelling and Bayesian GW data analysis, strong GW lensing statistics, and computational methods for population simulations and probability of detection calculations.
+
+With Achamveedu Gopakumar, Maria Haney, Tjonnie Li and Srishti Tiwari, I co-developed \href{https://doi.org/10.1103/94fx-wnjx}{\texttt{TaylorF2Ecck}}, an analytical frequency-domain inspiral approximant for nonspinning compact binaries in low-eccentricity orbits. It extends \texttt{TaylorF2} by consistently including all leading-order $e_0$ contributions from orbital dynamics, periastron advance and GW emission, in the phase up to 3PN order and in the amplitude at quadrupolar order. I implemented the waveform in C within a \texttt{LALSuite} fork and performed Bayesian analyses of GW170817 and GW190425 and injection studies. In a related project with Lalit Pathak and Achamveedu Gopakumar, we investigated the degeneracy between residual eccentricity and line-of-sight acceleration in the asymmetric-mass event \href{https://doi.org/10.3847/1538-4357/ae9cae}{GW190814}. I contributed to waveform implementation, match tests, parameter estimation and interpretation.
+
+I lead the development and maintenance of \href{https://ler.hemantaph.com/}{\texttt{ler}}, a Monte Carlo framework for simulating detectable strongly lensed and unlensed compact-binary populations and estimating their event rates. Its lensing statistics have been used in O3 candidate follow-up and searches for subthreshold counterparts. With Otto Akseli Hannuksela, I also lead the development of \href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}} for signal-to-noise ratio and detection probability calculations. My work involves numerical methods, CPU/GPU optimisation, Bayesian inference and detector-selection effects. With Anupreeta More and other collaborators, I also work on multimessenger lensing and GW counterparts to short gamma-ray bursts.
+
+My experience in analytical waveform development, implementation and GW data analysis is relevant to the advertised programme on asymmetric-mass binaries. I would welcome discussions about contributing to the group's existing research on source modelling and data analysis for LISA and developing my expertise in extreme mass-ratio inspirals (EMRIs). As outlined in my research statement, I would also investigate extending SNR and probability of detection calculations to LISA using appropriate waveform models and detector response. I would welcome the opportunity to join and contribute to the LISA Consortium.
+
+Alongside contributing to the group's research programme, I plan to continue my existing research and LVK/GRASP commitments. I have mentored undergraduate and graduate researchers, taught scientific Python and conducted GW data-analysis workshops, and would welcome opportunities to contribute to student mentoring at NUS.
+
+Thank you for considering my application.
+
+Sincerely,\\
+Phurailatpam Hemantakumar
+\end{document}

@@ -1,0 +1,33 @@
+AEI CRA 2027 — application form entries
+
+Past interest #1
+Post-Newtonian eccentric inspiral waveform modelling: co-development and C implementation of TaylorF2Ecck, Bayesian analyses of GW170817 and GW190425, and injection studies of waveform accuracy and parameter biases.
+
+Past interest #2
+Multimessenger astronomy: forecasts of GW counterparts to strongly lensed short GRBs and GRB counterparts to lensed binary neutron star mergers; Bayesian tests for strongly lensed GRBs using Fermi/GBM observations.
+
+Past interest #3
+Compact-binary population simulations and strong GW lensing statistics with ler; efficient SNR and probability of detection calculations with gwsnr; detector selection, numerical methods and uncertainty propagation.
+
+Present/future interest #1
+Collaborative eccentric inspiral waveform development: spin effects, higher-order eccentricity corrections, improved PN phasing, implementation and validation in LALSuite; extending the LOSA–eccentricity study to additional events.
+
+Present/future interest #2
+Multimessenger lensing: calibrate posterior odds for repeated GRB emission episodes, model intrinsic recurrence, extend the search to systems with more than two detected images, and explore joint GW–GRB associations.
+
+Present/future interest #3
+Star-formation-informed BBH merger histories, metallicity-dependent formation efficiency, formation-to-merger delays, uncertainty propagation in strong-lensing statistics and population-based cosmography; LVK/GRASP software development.
+
+Most relevant publications
+
+1. Constraining initial orbital eccentricity of inspiral-dominated gravitational-wave events with an analytic approximant
+https://doi.org/10.1103/94fx-wnjx
+
+2. Gravitational lensing: towards combining the multi-messengers
+https://doi.org/10.1098/rsta.2024.0127
+
+3. ler: LVK (LIGO-Virgo-KAGRA collaboration) event (compact-binary mergers) rate calculator and simulator
+https://doi.org/10.21105/joss.07420
+
+PhD year: 2027 (expected formal award; all programme requirements completed in November 2026).
+Current affiliation: The Chinese University of Hong Kong, Department of Physics.

@@ -1,0 +1,50 @@
+\documentclass[11pt]{article}
+\newcommand{\documenttype}{Research resume}
+
+\usepackage[a4paper,hmargin=0.83in,vmargin=0.76in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext,newtxmath,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
+\definecolor{accent}{HTML}{315B8A}
+\definecolor{link}{HTML}{5B4F7A}
+\hypersetup{colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,pdfauthor={Phurailatpam Hemantakumar}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+\setlist[enumerate]{leftmargin=19pt,itemsep=5pt,topsep=3pt,parsep=0pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}\fancyhead[R]{\small\documenttype}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\firstheading}[2]{\thispagestyle{plain}{\LARGE\bfseries\color{accent} #1}\par\vspace{3pt}{#2}\par\vspace{4pt}{\color{accent}\hrule}\vspace{7pt}}
+\newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}#1 & #2\end{tabularx}\par}
+\newcommand{\contact}{\href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\quad |\quad \href{https://hemantaph.com/}{hemantaph.com}\\Department of Physics, The Chinese University of Hong Kong\\Member, LIGO Scientific Collaboration (LSC)\quad |\quad \href{https://github.com/hemantaph}{GitHub}\quad |\quad \href{https://orcid.org/0000-0002-0471-3724}{ORCID}}
+\newcommand{\pub}[3]{\item #1. \href{#2}{[Publication]}\if\relax\detokenize{#3}\relax\else\\\emph{Contribution:} #3\fi}
+\raggedbottom
+
+\setlength{\parskip}{2pt}\titlespacing*{\section}{0pt}{6pt}{2pt}
+\begin{document}
+\firstheading{Phurailatpam Hemantakumar}{\contact}
+
+\section*{Education}
+\dated{\textbf{PhD in Physics}, The Chinese University of Hong Kong (CUHK)}{Aug 2020 -- Nov 2026}
+Thesis: \href{https://drive.google.com/file/d/1a42FGEO63S-GkCoQ15Y05ywtpIvfqjB8/view?usp=sharing}{\textit{Statistical and Data Analysis of Eccentric and Lensed Gravitational Waves}}.\\Supervisor: Otto Akseli Hannuksela.\\PhD research, examination, and all other programme requirements completed. Formal degree award expected on 31 March 2027.
+\dated{\textbf{M.Sc. in Physics}, Indian Institute of Technology Bombay}{Jul 2016 -- May 2018}
+\dated{\textbf{B.Sc. (Hons.) in Physics}, Hindu College, University of Delhi}{Jul 2012 -- May 2015}
+
+\section*{Research and computational experience}
+\textbf{Multimessenger astronomy:} GW--GRB counterpart detectability forecasts with Anupreeta More; Bayesian posterior-odds tests of strongly lensed Fermi/GBM short GRBs with Otto Akseli Hannuksela, Albert Kong and collaborators. Population modelling, sky localisation, time delays and light-curve Bayes factors.
+
+\textbf{Strong GW lensing and populations:} Lead developer and maintainer of \href{https://ler.hemantaph.com/}{\texttt{ler}} (Monte Carlo simulation of detectable populations and event rates). Source and lens models, numerical cross-sections, lens-equation solvers, detector selection and uncertainty propagation. Ongoing work on star-formation-informed BBH merger histories with Chunglee Kim and Jiyun Park.
+
+\textbf{Computational methods:} Lead developer of \href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}} with Otto Akseli Hannuksela. Partial-scaling interpolation, parallel waveform inner products and neural-network estimates of detectability. CPU/GPU optimisation using Numba, JAX and MLX.
+
+\textbf{Waveform modelling and Bayesian data analysis:} Co-developed \texttt{TaylorF2Ecck}, implemented in C in a \texttt{LALSuite} fork; analysed GW170817 and GW190425 and performed injection studies. Investigated the LOSA--eccentricity degeneracy in GW190814 with Lalit Pathak and Achamveedu Gopakumar.
+
+\textbf{Research internship:} AMS-02 internship, KIT, Germany (May--Jul 2017). C++ analysis of helium and carbon cosmic-ray events, differential rates and HEALPix sky maps.
+\section*{Selected publications}
+A. More and H. Phurailatpam (2025), \href{https://doi.org/10.1098/rsta.2024.0127}{Gravitational lensing: towards combining the multi-messengers}, Phil. Trans. R. Soc. A 383, 20240127.\\
+H. Phurailatpam et al. (2026), \href{https://doi.org/10.21105/joss.07420}{ler}, JOSS 11, 7420.\\
+H. Phurailatpam et al. (2026), \href{https://doi.org/10.1103/94fx-wnjx}{Constraining initial orbital eccentricity of inspiral-dominated gravitational-wave events with an analytic approximant}, Phys. Rev. D 114, 063003.\\
+H. Phurailatpam and O. A. Hannuksela (2024, revised 2026), \href{https://arxiv.org/abs/2412.09888}{gwsnr}, arXiv:2412.09888.
+\section*{Technical skills and collaboration}
+Python, C, C++, Mathematica, Bilby, LALSuite, Monte Carlo simulation, Bayesian parameter estimation and model comparison, nested sampling, numerical integration, CPU/GPU optimisation. LVK/GRASP project leadership and software support; mentoring undergraduate and graduate researchers.
+
+\end{document}

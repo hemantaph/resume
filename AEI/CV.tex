@@ -1,0 +1,105 @@
+\documentclass[11pt]{article}
+\newcommand{\documenttype}{Curriculum vitae}
+
+\usepackage[a4paper,hmargin=0.83in,vmargin=0.76in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext,newtxmath,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
+\definecolor{accent}{HTML}{315B8A}
+\definecolor{link}{HTML}{5B4F7A}
+\hypersetup{colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,pdfauthor={Phurailatpam Hemantakumar}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
+\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{9pt}{4pt}
+\setlist[enumerate]{leftmargin=19pt,itemsep=5pt,topsep=3pt,parsep=0pt}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}\fancyhead[R]{\small\documenttype}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\firstheading}[2]{\thispagestyle{plain}{\LARGE\bfseries\color{accent} #1}\par\vspace{3pt}{#2}\par\vspace{4pt}{\color{accent}\hrule}\vspace{7pt}}
+\newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}#1 & #2\end{tabularx}\par}
+\newcommand{\contact}{\href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\quad |\quad \href{https://hemantaph.com/}{hemantaph.com}\\Department of Physics, The Chinese University of Hong Kong\\Member, LIGO Scientific Collaboration (LSC)\quad |\quad \href{https://github.com/hemantaph}{GitHub}\quad |\quad \href{https://orcid.org/0000-0002-0471-3724}{ORCID}}
+\newcommand{\pub}[3]{\item #1. \href{#2}{[Publication]}\if\relax\detokenize{#3}\relax\else\\\emph{Contribution:} #3\fi}
+\raggedbottom
+
+\setlength{\parskip}{3pt}
+\begin{document}
+\firstheading{Phurailatpam Hemantakumar}{\contact}
+
+\section*{Education}
+\dated{\textbf{PhD in Physics}, The Chinese University of Hong Kong (CUHK)}{Aug 2020 -- Nov 2026}
+Thesis: \href{https://drive.google.com/file/d/1a42FGEO63S-GkCoQ15Y05ywtpIvfqjB8/view?usp=sharing}{\textit{Statistical and Data Analysis of Eccentric and Lensed Gravitational Waves}}.\\Supervisor: Otto Akseli Hannuksela.\\PhD research, examination, and all other programme requirements completed. Formal degree award expected on 31 March 2027.
+\dated{\textbf{M.Sc. in Physics}, Indian Institute of Technology Bombay}{Jul 2016 -- May 2018}
+\dated{\textbf{B.Sc. (Hons.) in Physics}, Hindu College, University of Delhi}{Jul 2012 -- May 2015}
+
+\section*{Research interests}
+Post-Newtonian eccentric waveform modelling and Bayesian GW data analysis; neutron star merger multimessenger astronomy; compact-binary populations, strong GW lensing and detector-selection effects.
+
+\section*{Research projects and contributions}
+\textbf{Modelling gravitational waves from binaries in eccentric orbits:}
+Residual orbital eccentricity probes compact binary formation channels; accurate waveforms are needed to measure it reliably and avoid biases in inferred source parameters. With Achamveedu Gopakumar, Maria Haney, Tjonnie Li and Srishti Tiwari, we developed \texttt{TaylorF2Ecck} (\href{https://doi.org/10.1103/94fx-wnjx}{Phurailatpam et al., 2026}), building on our earlier work (\href{https://doi.org/10.1103/PhysRevD.99.124008}{Tiwari et al., 2019}). This analytical frequency-domain inspiral approximant describes nonspinning compact binaries with low eccentricity ($e_0<0.1$, defined at 20 Hz). It extends \texttt{TaylorF2} by including leading-order eccentricity contributions from orbital dynamics, periastron advance and GW emission, with phasing through 3PN order and amplitude at quadrupolar order.
+
+I implemented the approximant in C within a fork of \texttt{LALSuite} and performed Bayesian analyses of GW170817 and GW190425 and injection studies. We found no evidence for measurable eccentricity or detectable effects of periastron advance and additional harmonics in these events. The injection studies established regimes in which these effects become distinguishable. We also found that insufficient PN phasing accuracy can bias the mass-ratio posterior.
+
+\textbf{Multimessenger astronomy:} Binary neutron star (BNS) mergers are thought to be a major source of short gamma-ray bursts (GRBs), as supported by the joint observation of GW170817 and GRB 170817A (\href{https://arxiv.org/abs/1710.05834}{Abbott et al., 2017}). Lensed short gamma ray bursts (GRBs) can guide searches for GW counterparts below standard detection thresholds; statistical tests are needed to distinguish lensing from unrelated bursts with similar properties. With Anupreeta More, we developed forecasts for the detectability of GW counterparts to strongly lensed short GRBs and of GRB counterparts to strongly lensed BNS GW signals, using \texttt{ler} and \texttt{gwsnr} (\href{https://doi.org/10.1098/rsta.2024.0127}{More and Phurailatpam, 2025}).
+
+With Otto Akseli Hannuksela, Albert Kong and other collaborators, we searched for strongly lensed pairs among 319 Fermi/GBM short GRBs (\href{https://github.com/hemantaph/lensed-GRB-GW-identification/blob/hemanta/paper/main.pdf}{project link}). We combined lensing statistics from \texttt{ler}, using the short-GRB population model of \href{https://doi.org/10.1051/0004-6361/202558577}{Pracchia \& Salafia (2026)}, with sky localisation, time delays and light-curve Bayes factors from empirical GRB templates. Among 61 selected pairs of distinct triggers, the highest posterior lensing odds were $5.89\times10^{-4}$ (lensing probability $0.0589\%$). A GRB-based search does not require a GW detection and could identify candidates for targeted GW follow-up.
+
+\textbf{Line-of-sight acceleration (LOSA).} Acceleration of a compact binary by a nearby massive companion and residual orbital eccentricity produce leading-order GW phase corrections with similar frequency dependence. Joint inference of acceleration and eccentricity tests for a tertiary companion while accounting for their similar effects on the waveform. With Lalit Pathak and Achamveedu Gopakumar, we investigated this degeneracy in GW190814 (\href{https://doi.org/10.3847/1538-4357/ae9cae}{Pathak et al., 2026}). My contributions included waveform implementation, match tests, parameter estimation and interpretation. Using 32 seconds of data and \texttt{IMRPhenomXPHM} augmented with leading-order LOSA and eccentricity corrections, we found a strong correlation between the LOSA and eccentricity parameters, indicating a degeneracy between the two effects, but no significant Bayesian evidence for either relative to the baseline model.
+
+\textbf{Strong gravitational-wave lensing statistics:}
+Lensed GWs can probe distant compact binaries, lens populations, and cosmology; interpreting them requires reliable rates and population priors that include lensing and detector selection. I lead the development and maintenance of \href{https://ler.hemantaph.com/}{\texttt{ler}}, a publicly available Monte Carlo framework for simulating detectable strongly lensed and unlensed GW populations and event rates (\href{https://doi.org/10.21105/joss.07420}{Phurailatpam et al., 2026}), with Otto Akseli Hannuksela, Anupreeta More, David Keitel, Chris Van Den Broeck and other collaborators. My contributions include implementations of source and lens population models, elliptical power-law lenses with external shear, semi-analytical lens-equation solvers for computing image properties, numerical cross-sections and optical depths, and detector-selection effects.
+
+These statistics have been applied to the follow-up and validation of O3 strong-lensing candidates (\href{https://arxiv.org/abs/2306.03827}{Janquart et al., 2023}), searches for subthreshold strongly lensed GW counterparts (\href{https://arxiv.org/abs/2403.16532}{Ng et al., 2025}) and the rate and time-delay terms entering Bayesian strong-lensing posterior odds (\href{https://arxiv.org/abs/2510.15463}{Hannuksela et al., 2026}). I have also implemented the propagation of uncertainties in population hyperparameters and from finite sampling into rate calculations; further analysis and publication are ongoing. With Chunglee Kim and Jiyun Park at Ewha Womans University, I am working on binary-black-hole (BBH) merger histories informed by cosmic star formation.
+
+\textbf{Signal-to-noise ratio (SNR) and probability of detection ($p_{\rm det}$):} Efficient SNR and probability of detection calculations make large population simulations and repeated rate estimates computationally practical. With Otto Akseli Hannuksela, I lead the development of \href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}} (\href{https://arxiv.org/abs/2412.09888}{Phurailatpam and Hannuksela, 2024}). The Python package uses partial-scaling interpolation and parallel processing of noise-weighted inner products to calculate SNRs, along with neural-network methods to estimate detectability. I maintain the code and documentation and provide user support for both \texttt{ler} and \texttt{gwsnr}.
+
+\section*{Technical skills}
+\textbf{Scientific computing:} Python, C, C++, Mathematica; Numba, JAX, Apple MLX; Git, Linux, macOS; \LaTeX.\\
+\textbf{GW tools:} Bilby (Bayesian parameter estimation and model comparison), LALSuite (waveform implementation), \texttt{ler}, \texttt{gwsnr}.\\
+\textbf{Numerical and statistical methods:} Monte Carlo simulation, rejection and importance sampling, numerical integration, interpolation, nested sampling, neural-network detectability estimates, match calculations, injection studies, CPU/GPU optimisation.\\
+\textbf{Sky mapping:} HEALPix mapping and analysis of cosmic-ray arrival directions (AMS-02).
+\section*{Research internship and LVK commitments}
+\dated{\textbf{AMS-02 research internship}, Karlsruhe Institute of Technology, Germany}{May -- Jul 2017}
+Analysed helium and carbon events from five years of AMS-02 observations using C++; studied differential rates across energy spectra and mapped spatial distributions in different coordinate systems using HEALPix. Project guided by Kai Fabian Bindel in the group of Prof. Wim de Boer.
+
+\textbf{LVK / GRASP:} Lead development and maintenance of \texttt{ler} and \texttt{gwsnr}; pledged ISR work towards GWTC-6 and GWTC-7, including updated rates, population priors for lensing candidate validation and hypothesis testing, forecasts for four-image systems, and calibration of the probability of detection against injection catalogues.
+\section*{Teaching and research mentoring}
+\textbf{Teaching assistant, CUHK:} General Physics for Engineers (2020), Astronomy (2020--2022), Engineering Physics: Mechanics and Thermodynamics (2021).
+
+\dated{Jiyun Park, PhD student, Ewha: SFR-informed BBH merger histories}{Oct 2026 -- present}
+\dated{Jihwan Park, M.Sc. student, Ewha: GW lensing rate predictions}{Jan -- May 2026}
+\dated{Yiwei Li, CUHK SURIP: lensing statistics and software documentation}{May -- Jun 2024}
+\dated{Brian Hiu Yeung Cheng, CUHK SURE programme}{Apr -- Jun 2024}
+\dated{Laura E. Uronen, early PhD research guidance; joint publication}{Aug -- Oct 2023}
+\dated{Leo C. Y. Ng, CUHK SURE: lensed GW forecasts; joint publication}{Feb -- Jun 2023}
+\section*{Selected publications}
+\textbf{More and Phurailatpam (2025).} \href{https://doi.org/10.1098/rsta.2024.0127}{Gravitational lensing: towards combining the multi-messengers}. Phil. Trans. R. Soc. A 383, 20240127.\\
+\textbf{Phurailatpam et al. (2026).} \href{https://doi.org/10.21105/joss.07420}{ler: LVK (LIGO-Virgo-KAGRA collaboration) event (compact-binary mergers) rate calculator and simulator}. JOSS 11, 7420.\\
+\textbf{Phurailatpam et al. (2026).} \href{https://doi.org/10.1103/94fx-wnjx}{Constraining initial orbital eccentricity of inspiral-dominated gravitational-wave events with an analytic approximant}. Phys. Rev. D 114, 063003.\\
+\textbf{Pathak, Phurailatpam and Gopakumar (2026).} \href{https://doi.org/10.3847/1538-4357/ae9cae}{On the Presence of a Tertiary Compact Object in GW190814}. ApJ 1009, 214.
+\par See the accompanying publication list for the full citations, individual contributions and LVK publication list.
+\section*{Selected talks, workshops and presentations}
+\dated{Resource person, Introductory Workshop on GW Data Analysis, Manipur University}{Oct 2026}
+\dated{Seminar, \textit{Detectable Strongly Lensed GWs: Populations, Rates, and Selection Effects}, IUCAA, Pune}{Sep 2026}
+\dated{Poster, eccentric inspiral parameter estimation, LVK Meeting, Pune}{Sep 2026}
+\dated{Python Foundations for Scientific Problem Solving, CUHK SURIP summer school}{Jun 2026}
+\dated{Talk on \texttt{ler}, East-Asia GW Science Workshop, Nagoya}{Dec 2025}
+\dated{Resource person, Workshop on GW Data Analysis, Manipur University}{Nov 2025}
+\dated{Poster on \texttt{ler}, Future of GW Astronomy, Bengaluru}{Oct 2025}
+\dated{Posters on \texttt{ler}, Rubin Strong Lensing Workshop, Oxford; Multimessenger Gravitational Lensing meeting, Manchester}{Mar 2024}
+\dated{Invited talk, eccentricity and subdominant harmonics in GW inference, Seoul}{Nov 2022}
+\dated{Invited talk, nested sampling and Bilby GW parameter estimation, GWnext}{Jan 2022}
+\section*{Selected fellowships and awards}
+\dated{Postgraduate studentship, CUHK}{2020}
+\dated{Karlsruhe House of Young Scientists internship grant, KIT}{2017}
+\dated{DST INSPIRE Fellowship, Government of India}{2012 -- 2016}
+\dated{State Merit Scholarship, Higher Education Manipur}{2012 -- 2015}
+
+\section*{Referees}
+\textbf{Otto Akseli Hannuksela} (PhD supervisor)\\Department of Physics, The Chinese University of Hong Kong, Hong Kong\\\href{mailto:oahannuksela@cuhk.edu.hk}{oahannuksela@cuhk.edu.hk}
+
+\textbf{Achamveedu Gopakumar} (research collaborator)\\Department of Astronomy and Astrophysics, Tata Institute of Fundamental Research, Mumbai, India\\\href{mailto:gopu@tifr.res.in}{gopu@tifr.res.in}
+
+\textbf{Tjonnie Li} (research collaborator)\\KU Leuven, Belgium\\\href{mailto:tjonnie.li@kuleuven.be}{tjonnie.li@kuleuven.be}
+
+\textbf{Chunglee Kim} (research collaborator)\\Department of Physics, Ewha Womans University, Korea\\\href{mailto:chunglee.kim@ewha.ac.kr}{chunglee.kim@ewha.ac.kr}
+
+\end{document}
