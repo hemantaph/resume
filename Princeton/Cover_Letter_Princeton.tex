@@ -2,19 +2,15 @@
 \usepackage[a4paper,hmargin=0.70in,vmargin=0.65in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{lmodern,amsmath,amssymb,microtype,xcolor,titlesec,fancyhdr,hyperref}
+\usepackage{newtxtext,amsmath,amssymb,microtype,xcolor,titlesec,fancyhdr,hyperref}
 
-\definecolor{accent}{HTML}{315B8A}
 \hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Phurailatpam Hemantakumar},pdftitle={Cover letter and research statement | Princeton Leinweber Fellowship}}
-\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
-\titleformat{\section}{\fontsize{12}{14.4}\selectfont\sffamily\bfseries\color{accent}}{}{0pt}{}
-\titlespacing*{\section}{0pt}{7pt}{3pt}
-\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phurailatpam Hemantakumar}\fancyhead[R]{\small Princeton Leinweber Fellowship}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
+\newcommand{\applicationType}{Cover letter}
+\input{../application_layout}
+\renewcommand{\specialty}{\separator Gravitational-wave Physics}
 \begin{document}
-\thispagestyle{plain}\begingroup\setlength{\parskip}{0pt}
-{\fontsize{24.88}{30}\selectfont\sffamily\bfseries\color{accent}\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}\par\vspace{2pt}
-{\fontsize{10}{12}\selectfont\sffamily Gravitational-wave Physics\\Department of Physics, The Chinese University of Hong Kong\\Member, LIGO Scientific Collaboration (LSC)\\
-\href{https://hemantaph.com}{Website} | \href{https://github.com/hemantaph}{GitHub} | \href{https://orcid.org/0000-0002-0471-3724}{ORCID} | \href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\par}\vspace{2pt}{\color{accent}\hrule}\vspace{3pt}\endgroup
+\applicationHeader{}
+
 \vspace{5pt}
 28 November 2026\\
 Selection Committee, Leinweber Forum for Theoretical Physics\\
@@ -60,7 +56,7 @@ I implemented the approximant in C within a fork of \texttt{LALSuite}, a collect
 \section*{4. Research at Princeton and existing commitments}
 I would welcome discussions with Sylvia Biscoveanu on compact-binary populations and Bayesian inference, with Frans Pretorius on eccentric binary dynamics and waveform modelling, with Jo Dunkley on cosmological inference and with Romain Teyssier on star formation and galaxy populations.
 
-As a member of the LIGO Scientific Collaboration, I will continue my pledged GRASP work, including eccentric waveform development and implementation, leadership and support of \texttt{ler} and \texttt{gwsnr}, and ISR-weighted \texttt{ler} work towards GWTC-6 and GWTC-7. This work includes updated rates and population priors for strong-lensing analyses such as candidate validation and hypothesis testing, forecasts for four-image systems and sources near caustics, and the \texttt{gwsnr} improvements described above.
+As a member of the LVK Collaboration, I will continue my pledged GRASP work, including eccentric waveform development and implementation, leadership and support of \texttt{ler} and \texttt{gwsnr}, and ISR-weighted \texttt{ler} work towards GWTC-6 and GWTC-7. This work includes updated rates and population priors for strong-lensing analyses such as candidate validation and hypothesis testing, forecasts for four-image systems and sources near caustics, and the \texttt{gwsnr} improvements described above.
 
 Thank you for considering my application.
 

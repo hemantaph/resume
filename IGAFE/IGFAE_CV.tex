@@ -1,35 +1,24 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[margin=0.62in]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern}
+\usepackage{newtxtext}
 \usepackage{microtype}
-\setlength{\emergencystretch}{2em}
+
 \usepackage{hyperref}
 \usepackage{enumitem}
 \usepackage{titlesec}
 \usepackage{fancyhdr}
 \hypersetup{colorlinks=true,urlcolor=blue,linkcolor=black}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{1pt}
+
 \setlist[itemize]{leftmargin=1.3em,topsep=2pt,itemsep=1pt,parsep=0pt}
-\titleformat{\section}{\normalsize\bfseries}{}{0pt}{}[\titlerule]
-\titlespacing*{\section}{0pt}{6pt}{2pt}
-\pagestyle{fancy}
-\fancyhf{}
-\fancyfoot[C]{\small \thepage/2}
-\renewcommand{\headrulewidth}{0pt}
 \newcommand{\entry}[2]{\textbf{#1}\hfill #2\par}
 \newcommand{\pub}[1]{\item #1}
 \hypersetup{pdftitle={Curriculum vitae | Phurailatpam Hemantakumar | IGFAE},pdfauthor={Phurailatpam Hemantakumar}}
-
+\newcommand{\applicationType}{Curriculum vitae}
+\input{../application_layout}
+\setlength{\parskip}{1.5pt}
 \begin{document}
-\begin{center}
-{\Large\bfseries Phurailatpam Hemantakumar}\\[3pt]
-Department of Physics, The Chinese University of Hong Kong, Hong Kong\\
-\href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\quad
-\href{https://hemantaph.com}{hemantaph.com}\quad
-\href{https://github.com/hemantaph}{github.com/hemantaph}
-\end{center}
+\applicationHeader{}
 
 \section*{Research interests}
 Strong lensing of gravitational waves; compact-binary populations and selection effects; eccentric waveform modelling and Bayesian parameter estimation; multimessenger GW--GRB lensing; gravitational-wave cosmology.
@@ -58,7 +47,7 @@ With Lalit Pathak and Achamveedu Gopakumar, studied the degeneracy of line-of-si
 With Anupreeta More, developed detectability forecasts for lensed GW and short gamma-ray burst counterparts (\href{https://arxiv.org/abs/2502.02536}{arXiv:2502.02536}). With Otto Akseli Hannuksela, Albert Kong and other collaborators, developing Bayesian lensing tests for multiple GRBs using sky-localisation and time-delay information.
 
 \section*{Collaboration and scientific service}
-Member of the LIGO Scientific Collaboration; project leader of \texttt{ler}. LVK/GRASP commitments include development, testing, and user support for \texttt{ler}, with ISR-weighted activities planned towards GWTC-6 and GWTC-7; continued \texttt{gwsnr} development and support. Eccentric waveform development and implementation are also planned GRASP activities.
+Member of the LIGO--Virgo--KAGRA (LVK) Collaboration; project leader of \texttt{ler}. LVK/GRASP commitments include development, testing, and user support for \texttt{ler}, with ISR-weighted activities planned towards GWTC-6 and GWTC-7; continued \texttt{gwsnr} development and support. Eccentric waveform development and implementation are also planned GRASP activities.
 
 \section*{Research mentoring and teaching}
 \begin{itemize}

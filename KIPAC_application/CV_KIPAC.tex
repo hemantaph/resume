@@ -1,15 +1,13 @@
 \documentclass[11pt]{article}
-\newcommand{\documenttype}{Curriculum vitae}
 \input{application_style}
-\setlength{\parskip}{2pt}
-\titlespacing*{\section}{0pt}{8pt}{4pt}
+
 \hypersetup{pdftitle={Curriculum vitae | Phurailatpam Hemantakumar}}
+\newcommand{\applicationType}{Curriculum vitae}
+\input{../application_layout}
+\renewcommand{\location}{, Sha Tin, Hong Kong}
+\setlength{\parskip}{1.5pt}
 \begin{document}
-\firstheading{\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}{%
-\href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\quad |\quad +852 9867 8178\\
-\href{https://hemantaph.com/}{hemantaph.com}\quad |\quad
-\href{https://github.com/hemantaph}{github.com/hemantaph}\\
-Department of Physics, The Chinese University of Hong Kong, Sha Tin, Hong Kong}
+\applicationHeader[\separator +852 9867 8178]{}
 
 \section*{Education}
 \dated{\textbf{PhD in Physics}, The Chinese University of Hong Kong}{2020--2026}
@@ -30,7 +28,7 @@ Supervisor: Otto Akseli Hannuksela. Degree award expected December 2026.
 \textbf{Multimessenger lensing.} With Anupreeta More, co-authored \href{https://arxiv.org/abs/2502.02536}{forecasts for lensed short gamma-ray bursts and binary-neutron-star GW counterparts}. In collaboration with Otto Akseli Hannuksela and \href{https://iphd.site.nthu.edu.tw/p/406-1222-87294,r5205.php?Lang=en}{Albert Kong}, developing Bayesian posterior-odds tests for multiple GRBs using sky-localisation and time-delay information.
 
 \section*{LVK/GRASP commitments and service}
-LIGO Scientific Collaboration member. LVK/GRASP commitments: project leadership, development, testing, documentation, and user support for \texttt{ler}, including ISR-weighted work towards GWTC-6 and GWTC-7; continued \texttt{gwsnr} development and support. Planned GRASP activities also include eccentric waveform development and implementation.
+LIGO--Virgo--KAGRA (LVK) Collaboration member. LVK/GRASP commitments: project leadership, development, testing, documentation, and user support for \texttt{ler}, including ISR-weighted work towards GWTC-6 and GWTC-7; continued \texttt{gwsnr} development and support. Planned GRASP activities also include eccentric waveform development and implementation.
 
 \section*{Computational and statistical methods}
 \textbf{Programming:} Python, C, C++, Fortran, Mathematica; NumPy, SciPy, Numba, JAX, MLX.\\

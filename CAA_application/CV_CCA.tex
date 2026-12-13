@@ -1,15 +1,13 @@
 \documentclass[11pt]{article}
-\newcommand{\documenttype}{Curriculum vitae}
 \input{application_style}
-\setlength{\parskip}{4pt}
-\titlespacing*{\section}{0pt}{8pt}{4pt}
+
 \hypersetup{pdftitle={Curriculum vitae | Phurailatpam Hemantakumar | CCA}}
+\newcommand{\applicationType}{Curriculum vitae}
+\input{../application_layout}
+\renewcommand{\location}{, Sha Tin, Hong Kong}
+\setlength{\parskip}{2pt}
 \begin{document}
-\firstheading{Phurailatpam Hemantakumar}{%
-\href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\quad |\quad +852 9867 8178\\
-\href{https://hemantaph.com/}{hemantaph.com}\quad |\quad
-\href{https://github.com/hemantaph}{github.com/hemantaph}\\
-Department of Physics, The Chinese University of Hong Kong, Sha Tin, Hong Kong}
+\applicationHeader[\separator +852 9867 8178]{}
 
 \section*{Education}
 \dated{\textbf{PhD in Physics}, The Chinese University of Hong Kong}{2020--2026}
@@ -71,7 +69,6 @@ Supervised work on \texttt{ler} statistics and documentation, and cluster-lensin
 
 \section*{Scientific collaboration and service}
 IGWN/LVK contributions through software development, testing, documentation, and user support. GRASP commitments include ISR-weighted \texttt{ler} development and non-ISR \texttt{gwsnr} work. Contributed to collaborative GW lensing follow-up and population-forecast studies.
-
 
 \newpage
 \section*{Bibliography}

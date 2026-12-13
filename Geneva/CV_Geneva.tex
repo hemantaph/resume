@@ -1,22 +1,19 @@
 \documentclass[11pt]{article}
 \usepackage[a4paper,hmargin=0.70in,vmargin=0.68in]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,amsmath,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
-\definecolor{accent}{HTML}{315B8A}
+\usepackage{newtxtext,amsmath,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
 \hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Phurailatpam Hemantakumar},pdftitle={Curriculum vitae | University of Geneva}}
-\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
-\titleformat{\section}{\large\sffamily\bfseries\color{accent}}{}{0pt}{}
-\titlespacing*{\section}{0pt}{8pt}{3pt}
-\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}\fancyhead[R]{\small Curriculum vitae}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
+
 \newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}#1&#2\end{tabularx}\par}
 \newcommand{\pub}[3]{\item #1. \href{#2}{[Publication]}\if\relax\detokenize{#3}\relax\else\\\textit{Contribution:} #3\fi}
 \setlist[enumerate]{leftmargin=20pt,itemsep=3pt,topsep=2pt,parsep=0pt}
+\newcommand{\applicationType}{Curriculum vitae}
+\input{../application_layout}
+\renewcommand{\specialty}{\separator Gravitational-wave Physics}
+\setlength{\parskip}{2pt}
 \begin{document}
-\thispagestyle{plain}
-{\fontsize{24}{29}\selectfont\sffamily\bfseries\color{accent}\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}\par
-{\small\sffamily Gravitational-wave Physics\\Department of Physics, The Chinese University of Hong Kong\\Member, LIGO Scientific Collaboration (LSC)\\
-\href{https://hemantaph.com}{Website} | \href{https://github.com/hemantaph}{GitHub} | \href{https://orcid.org/0000-0002-0471-3724}{ORCID} | \href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}}\par
-{\color{accent}\hrule}
+\applicationHeader{}
+
 \section*{Education}
 \dated{\textbf{PhD in Physics}, The Chinese University of Hong Kong (CUHK)}{Aug 2020 -- Nov 2026}
 Thesis: \href{https://drive.google.com/file/d/1a42FGEO63S-GkCoQ15Y05ywtpIvfqjB8/view?usp=sharing}{\textit{Statistical and Data Analysis of Eccentric and Lensed Gravitational Waves}}. Supervisor: Otto Akseli Hannuksela.\\

@@ -1,24 +1,20 @@
 \documentclass[11pt]{article}
-\newcommand{\documenttype}{Statement of research interests}
 \usepackage[a4paper,margin=0.85in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{lmodern,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
-\definecolor{accent}{HTML}{315B8A}
+\usepackage{newtxtext,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
 \definecolor{link}{HTML}{5B4F7A}
 \hypersetup{colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,pdfauthor={Phurailatpam Hemantakumar}}
-\setlength{\parindent}{0pt}\setlength{\parskip}{1.5pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
-\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}
-\titlespacing*{\section}{0pt}{9pt}{4pt}
+
 \setlist[itemize]{leftmargin=16pt,itemsep=2pt,topsep=3pt,parsep=0pt}
 \setlist[enumerate]{leftmargin=20pt,itemsep=5pt,topsep=3pt,parsep=0pt}
-\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phurailatpam Hemantakumar}\fancyhead[R]{\small\documenttype}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
-\newcommand{\firstheading}[2]{\thispagestyle{plain}{\LARGE\bfseries\color{accent}#1}\par\vspace{3pt}{#2}\par\vspace{4pt}{\color{accent}\hrule}\vspace{7pt}}
 \newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}#1&#2\end{tabularx}\par}
-\newcommand{\contact}{\href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\quad|\quad +852 9867 8178\quad|\quad\href{https://hemantaph.com}{hemantaph.com}\\Department of Physics, The Chinese University of Hong Kong}
 \hypersetup{pdftitle={Statement of research interests | Phurailatpam Hemantakumar | Kavli IPMU}}
+\newcommand{\applicationType}{Research statement}
+\input{../application_layout}
 \begin{document}
-\firstheading{Statement of research interests}{Phurailatpam Hemantakumar\quad|\quad Kavli IPMU (PD2026)}
+\applicationHeader{Statement of research interests \enspace\textbar\enspace Kavli IPMU (PD2026)}
+
 \textbf{Research interests:} Compact-binary populations, strong gravitational-wave lensing statistics, modelling gravitational waves from binaries in eccentric orbits, and Bayesian data analysis.
 
 My research spans two main areas: strong gravitational-wave (GW) lensing statistics and eccentric waveform modelling and data analysis. I also develop computational tools for calculating signal-to-noise ratios and estimating detection probabilities in GW population simulations, and pursue projects on line-of-sight acceleration and multimessenger lensing. At Kavli IPMU, I intend to continue these research directions through independent and collaborative research.
@@ -57,7 +53,7 @@ I have some familiarity with binary population synthesis. For a journal club, I 
 \textbf{Multimessenger lensing.} With Anupreeta More, we forecast the detectability of lensed GW counterparts to lensed short gamma-ray bursts (GRBs) and of GRB counterparts to lensed GW systems [13]. With Otto Akseli Hannuksela, Albert Kong and other collaborators, we are developing Bayesian posterior-odds tests of whether multiple GRBs are lensed images of the same source, initially using sky localisation and observed time delays. I plan to complete and validate the statistical framework, accounting for measurement uncertainties, unrelated-burst coincidences, lensing-rate priors, and GRB selection. I will then incorporate light-curve information and explore joint GW--GRB associations.
 
 \section*{4. LVK commitments and broader contributions}
-I am a member of the LIGO Scientific Collaboration. My existing LVK/GRASP commitments include continued leadership and support of \texttt{ler} and \texttt{gwsnr}, including ISR-weighted \texttt{ler} work towards GWTC-6 and GWTC-7. Planned deliverables include updated rates and population priors for lensing analyses and improved detection-probability estimates. Eccentric waveform development and implementation are also planned GRASP activities. I intend to continue these responsibilities alongside my research at Kavli IPMU.
+I am a member of the LIGO--Virgo--KAGRA (LVK) Collaboration. My existing LVK/GRASP commitments include continued leadership and support of \texttt{ler} and \texttt{gwsnr}, including ISR-weighted \texttt{ler} work towards GWTC-6 and GWTC-7. Planned deliverables include updated rates and population priors for lensing analyses and improved detection-probability estimates. Eccentric waveform development and implementation are also planned GRASP activities. I intend to continue these responsibilities alongside my research at Kavli IPMU.
 
 I have mentored undergraduate, M.Sc., and early-stage PhD researchers, taught scientific Python at CUHK, and conducted GW data-analysis workshops and lectures. I would contribute to student mentoring, practical computational training and reproducible research at Kavli IPMU through similar activities. My experience leading scientific software development and carrying analytical models through implementation and data analysis provides a foundation for independent research as well as collaborative work across disciplines.
 

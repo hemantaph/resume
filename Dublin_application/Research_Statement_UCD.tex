@@ -1,25 +1,18 @@
-\documentclass[12pt]{article}
-\newcommand{\documenttype}{Document}
+\documentclass[11pt]{article}
 \usepackage[a4paper,margin=0.85in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{lmodern,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
-\definecolor{accent}{HTML}{315B8A}
+\usepackage{newtxtext,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
 \definecolor{link}{HTML}{5B4F7A}
 \hypersetup{colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,pdfauthor={Phurailatpam Hemantakumar}}
-\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
-\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}
-\titlespacing*{\section}{0pt}{10pt}{5pt}
+
 \setlist[itemize]{leftmargin=16pt,itemsep=2pt,topsep=3pt,parsep=0pt}
-\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}\fancyhead[R]{\small\documenttype}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
-\newcommand{\firstheading}[2]{\thispagestyle{plain}{\LARGE\bfseries\color{accent}#1}\par\vspace{3pt}{#2}\par\vspace{4pt}{\color{accent}\hrule}\vspace{8pt}}
 \newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}#1&#2\end{tabularx}\par}
-\newcommand{\contact}{\href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\quad|\quad +852 9867 8178\quad|\quad\href{https://hemantaph.com}{hemantaph.com}\\Department of Physics, The Chinese University of Hong Kong}
-\renewcommand{\documenttype}{Research statement}
 \hypersetup{pdftitle={Research statement | UCD EMRIWaveforms}}
-\setlength{\parskip}{5pt}
+\newcommand{\applicationType}{Research statement}
+\input{../application_layout}
 \begin{document}
-\firstheading{Research statement}{\href{https://hemantaph.com}{Phurailatpam Hemantakumar}\quad|\quad EMRIWaveforms, University College Dublin}
+\applicationHeader{EMRIWaveforms, University College Dublin}
 
 My research focuses on post-Newtonian (PN) waveform modelling and Bayesian parameter estimation for eccentric compact-binary inspirals. I am interested in how accurately we can measure residual orbital eccentricity from gravitational-wave (GW) observations, and how approximations in the waveform affect the inferred binary parameters.
 
@@ -46,7 +39,7 @@ One question from our analysis of GW170817 and GW190425 is how accurately the in
 \textbf{Line-of-sight acceleration.} With Lalit Pathak and Achamveedu Gopakumar, I plan to extend our GW190814 analysis to more events using higher-order eccentric corrections and a more general treatment of time-dependent source acceleration, such as that of \href{https://arxiv.org/abs/2604.00253}{Zhao et al. (2026)}. Joint inference and injection studies will assess how well eccentricity and acceleration can be distinguished and how waveform assumptions affect the results.
 
 \section*{Existing LVK/GRASP commitments}
-I am a member of the LIGO Scientific Collaboration and will continue the work I have pledged through GRASP. Eccentric waveform development and implementation are among my planned GRASP activities.
+I am a member of the LIGO--Virgo--KAGRA (LVK) Collaboration and will continue the work I have pledged through GRASP. Eccentric waveform development and implementation are among my planned GRASP activities.
 
 My commitments include continued leadership and support of \texttt{ler} and \texttt{gwsnr}, including \texttt{ler} work weighted for ISR towards GWTC-6 and GWTC-7. For \texttt{ler}, I will provide updated rates and population priors for lensing analyses, including forecasts for four images and sources near caustics. For \texttt{gwsnr}, I will compare detection-probability estimates with injection recoveries to calibrate the sensitivity, extend waveform support and improve computational performance.
 \end{document}

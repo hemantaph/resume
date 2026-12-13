@@ -1,15 +1,14 @@
 \documentclass[11pt]{article}
 \usepackage[a4paper,margin=0.75in]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern,microtype,xcolor,hyperref}
-\definecolor{accent}{HTML}{315B8A}
+\usepackage{newtxtext,microtype,xcolor,hyperref}
 \hypersetup{colorlinks=true,urlcolor=accent,pdfauthor={Phurailatpam Hemantakumar},pdftitle={Cover letter | University of Geneva}}
-\setlength{\parindent}{0pt}\setlength{\parskip}{7pt}\pagestyle{empty}
+\newcommand{\applicationType}{Cover letter}
+\input{../application_layout}
+\renewcommand{\specialty}{\separator Gravitational-wave Physics}
 \begin{document}
-{\fontsize{24}{29}\selectfont\sffamily\bfseries\color{accent} Phurailatpam Hemantakumar}\par
-{\small\sffamily Gravitational-wave Physics\\Department of Physics, The Chinese University of Hong Kong\\Member, LIGO Scientific Collaboration (LSC)\\
-\href{https://hemantaph.com}{Website} \enspace|\enspace \href{https://github.com/hemantaph}{GitHub} \enspace|\enspace \href{https://orcid.org/0000-0002-0471-3724}{ORCID} \enspace|\enspace \href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}}\par
-{\color{accent}\hrule}\vspace{4pt}
+\applicationHeader{}
+
 \hfill 11 December 2026\par
 Prof. Giulia Cusin and Members of the Selection Committee\\
 Department of Astronomy, University of Geneva\\

@@ -1,25 +1,20 @@
-\documentclass[10pt]{article}
-\newcommand{\documenttype}{Document}
+\documentclass[11pt]{article}
 \usepackage[a4paper,margin=0.72in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{lmodern,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
-\definecolor{accent}{HTML}{315B8A}
+\usepackage{newtxtext,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
 \definecolor{link}{HTML}{5B4F7A}
 \hypersetup{colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,pdfauthor={Phurailatpam Hemantakumar}}
-\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
-\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}
-\titlespacing*{\section}{0pt}{6pt}{3pt}
+
 \setlist[itemize]{leftmargin=16pt,itemsep=2pt,topsep=3pt,parsep=0pt}
-\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phurailatpam Hemantakumar}\fancyhead[R]{\small\documenttype}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
-\newcommand{\firstheading}[2]{\thispagestyle{plain}{\LARGE\bfseries\color{accent}#1}\par\vspace{3pt}{#2}\par\vspace{4pt}{\color{accent}\hrule}\vspace{8pt}}
 \newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}#1&#2\end{tabularx}\par}
-\newcommand{\contact}{\href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\quad|\quad +852 9867 8178\quad|\quad\href{https://hemantaph.com}{hemantaph.com}\\Department of Physics, The Chinese University of Hong Kong}
-\renewcommand{\documenttype}{Curriculum vitae}
 \hypersetup{pdftitle={Curriculum vitae | Phurailatpam Hemantakumar | Monash OzGrav}}
-\setlength{\parskip}{2pt}
+\newcommand{\applicationType}{Curriculum vitae}
+\input{../application_layout}
+\setlength{\parskip}{1.5pt}
 \begin{document}
-\firstheading{Phurailatpam Hemantakumar}{\contact\\Citizenship: Indian\quad|\quad\href{https://github.com/hemantaph}{github.com/hemantaph}}
+\applicationHeader[\separator +852 9867 8178]{Citizenship: Indian}
+
 \section*{Research interests}
 Gravitational-wave astronomy; strongly lensed compact-binary populations and rates; Bayesian inference and detector selection; eccentric inspiral waveforms; multimessenger gravitational lensing; population astrophysics.
 \section*{Education}
@@ -36,7 +31,7 @@ Thesis: \textit{Statistical and Data Analysis of Eccentric and Lensed Gravitatio
 
 \textbf{Population inference and multimessenger lensing.} Working with Chunglee Kim and Jiyun Park on star-formation-informed binary-black-hole merger-rate histories, including formation-efficiency and delay-time uncertainties. With Anupreeta More, developed detectability forecasts for lensed short gamma-ray bursts and their gravitational-wave counterparts (Phil. Trans. R. Soc. A, 2025). Contributing to Bayesian posterior-odds methods for multimessenger and repeated transient associations.
 \section*{LIGO--Virgo--KAGRA collaboration and research service}
-Member of the LIGO Scientific Collaboration. LVK/GRASP commitments include leadership, development, validation, documentation and user support for \texttt{ler}, including work towards GWTC-6 and GWTC-7, and continuing \texttt{gwsnr} development. My lensing statistics have contributed to follow-up analyses, candidate assessment, and posterior-odds calculations.
+Member of the LIGO--Virgo--KAGRA (LVK) Collaboration. LVK/GRASP commitments include leadership, development, validation, documentation and user support for \texttt{ler}, including work towards GWTC-6 and GWTC-7, and continuing \texttt{gwsnr} development. My lensing statistics have contributed to follow-up analyses, candidate assessment, and posterior-odds calculations.
 \section*{Computational and statistical methods}
 \textbf{Programming:} Python, C, C++, Fortran, Mathematica; NumPy, SciPy, Numba, JAX, MLX.\\
 \textbf{Inference and simulation:} Bayesian parameter estimation and model comparison; nested sampling; Monte Carlo and importance sampling; selection effects; statistical population modelling; numerical integration and interpolation; accelerated CPU/GPU computation. Tools: \texttt{bilby}, \texttt{LALSuite}, Git, Linux, and \LaTeX.

@@ -1,31 +1,24 @@
 \documentclass[11pt]{article}
-\newcommand{\documenttype}{Document}
 \usepackage[a4paper,margin=0.85in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{lmodern,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
-\definecolor{accent}{HTML}{315B8A}
+\usepackage{newtxtext,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
 \definecolor{link}{HTML}{5B4F7A}
 \hypersetup{colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,pdfauthor={Phurailatpam Hemantakumar}}
-\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
-\titleformat{\section}{\normalsize\bfseries\color{accent}}{}{0pt}{}
-\titlespacing*{\section}{0pt}{9pt}{4pt}
+
 \setlist[itemize]{leftmargin=16pt,itemsep=2pt,topsep=3pt,parsep=0pt}
-\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}\fancyhead[R]{\small\documenttype}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
-\newcommand{\firstheading}[2]{\thispagestyle{plain}{\LARGE\bfseries\color{accent}#1}\par\vspace{3pt}{#2}\par\vspace{4pt}{\color{accent}\hrule}\vspace{8pt}}
 \newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}#1&#2\end{tabularx}\par}
-\newcommand{\contact}{\href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\quad|\quad +852 9867 8178\quad|\quad\href{https://hemantaph.com}{hemantaph.com}\\Department of Physics, The Chinese University of Hong Kong}
-\renewcommand{\documenttype}{Selection criteria}
 \hypersetup{pdftitle={Response to key selection criteria | Monash OzGrav 698908}}
-\setlength{\parskip}{5pt}
+\newcommand{\applicationType}{Selection criteria}
+\input{../application_layout}
 \begin{document}
-\firstheading{Response to key selection criteria}{\href{https://hemantaph.com}{Phurailatpam Hemantakumar}\quad|\quad Research Fellow -- Gravitational Wave Discovery (OzGrav)\\Monash University, Job No. 698908\quad|\quad 21 November 2026}
+\applicationHeader{Response to key selection criteria \enspace\textbar\enspace Research Fellow -- Gravitational Wave Discovery (OzGrav)\\Monash University, Job No. 698908\quad|\quad 21 November 2026}
 
 \section*{1. A doctoral qualification in the relevant discipline or a closely related field}
 I have completed the research and examination requirements for a PhD in Physics at The Chinese University of Hong Kong (CUHK), supervised by Dr Otto Akseli Hannuksela. My thesis, \textit{Statistical and Data Analysis of Eccentric and Lensed Gravitational Waves}, investigates statistical predictions for gravitational-wave (GW) lensing and the modelling and inference of eccentric compact-binary signals. The formal degree award is expected in early 2027. My earlier qualifications are an M.Sc. in Physics from IIT Bombay and a B.Sc. (Hons.) in Physics from the University of Delhi.
 
 \section*{2. Experience in gravitational-wave astronomy, general relativity, or high-energy astrophysics (or a closely related field)}
-My research is in GW astronomy, particularly strong gravitational lensing, compact-binary populations, signal detectability, and waveform modelling. I lead development of \href{https://ler.hemantaph.com/}{\texttt{ler}}, which models lensed and unlensed compact-binary populations and uses source and lens population models and detector selection to predict detectable event rates. I also lead development of \href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}} for efficient signal-to-noise ratio and detection-probability calculations. As a member of the LIGO Scientific Collaboration, I contribute lensing statistics to analyses of observed events and LVK population studies.
+My research is in GW astronomy, particularly strong gravitational lensing, compact-binary populations, signal detectability, and waveform modelling. I lead development of \href{https://ler.hemantaph.com/}{\texttt{ler}}, which models lensed and unlensed compact-binary populations and uses source and lens population models and detector selection to predict detectable event rates. I also lead development of \href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}} for efficient signal-to-noise ratio and detection-probability calculations. As a member of the LIGO--Virgo--KAGRA (LVK) Collaboration, I contribute lensing statistics to analyses of observed events and LVK population studies.
 
 I co-developed \texttt{TaylorF2Ecck}, an analytic post-Newtonian model for low-eccentricity inspirals, implemented it in a \texttt{LALSuite} fork, and performed Bayesian parameter estimation for GW170817 and GW190425. In a separate study with Lalit Pathak and Achamveedu Gopakumar, we investigated the degeneracy between orbital eccentricity and line-of-sight acceleration in GW190814.
 
@@ -51,7 +44,7 @@ I have written and co-written refereed articles, software papers, scientific doc
 I taught \emph{Python Foundations for Scientific Problem Solving} at the CUHK SURIP Summer School and conducted GW data-analysis workshops at Manipur University in November 2025 and October 2026.
 
 \section*{7. Awareness of confidentiality, privacy and appropriate information handling}
-As a member of the LIGO Scientific Collaboration, I follow LVK review and release procedures in my lensing work. For the O3 lensing follow-up, I contributed simulated magnification ratios and time delays to the analysis of candidate events. The methods and findings reported in the \href{https://doi.org/10.1093/mnras/stad2909}{published study} are public. Internal discussions of individual candidates remain collaboration material.
+As a member of the LVK Collaboration, I follow LVK review and release procedures in my lensing work. For the O3 lensing follow-up, I contributed simulated magnification ratios and time delays to the analysis of candidate events. The methods and findings reported in the \href{https://doi.org/10.1093/mnras/stad2909}{published study} are public. Internal discussions of individual candidates remain collaboration material.
 
 I also work with Otto Akseli Hannuksela, Albert Kong and colleagues on an unpublished analysis of possible lensed gamma-ray bursts. In describing this project publicly, I distinguish the method we are developing from preliminary results still under discussion. The same distinction applies to attribution: authorship of a public paper is a matter of record, while a colleague's comments on a draft are private correspondence.
 

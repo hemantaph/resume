@@ -1,22 +1,16 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage[hmargin=0.65in,vmargin=0.55in]{geometry}
 \usepackage[T1]{fontenc}
-\usepackage{lmodern}
+\usepackage{newtxtext}
 \usepackage{microtype}
 \usepackage{hyperref}
 \usepackage{titlesec}
 \hypersetup{colorlinks=true,urlcolor=blue}
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{1pt}
-\titleformat{\section}{\normalsize\bfseries}{}{0pt}{}[\titlerule]
-\titlespacing*{\section}{0pt}{5pt}{3pt}
-
+\newcommand{\applicationType}{Research proposal}
+\input{../application_layout}
+\setlength{\parskip}{1.5pt}
 \begin{document}
-\begin{center}
-{\large\bfseries Research proposal and eligibility statement}\\[3pt]
-Phurailatpam Hemantakumar\\
-Juan de la Cierva 2026 --- IGFAE, Universidade de Santiago de Compostela
-\end{center}
+\applicationHeader{Research proposal and eligibility statement\\Juan de la Cierva 2026 --- IGFAE, Universidade de Santiago de Compostela}
 
 \section*{Research proposal}
 At IGFAE, I would develop gravitational-wave (GW) lensing statistics and waveform models to infer compact-binary populations, environments, and cosmology. My experience combines population simulation, analytical waveform development, scientific software, and Bayesian data analysis, matching IGFAE's interests in gravitational waves, star formation, and cosmology.

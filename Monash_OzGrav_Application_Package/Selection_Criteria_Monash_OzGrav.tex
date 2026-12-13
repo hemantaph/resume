@@ -1,31 +1,25 @@
-\documentclass[10pt]{article}
-\newcommand{\documenttype}{Document}
+\documentclass[11pt]{article}
 \usepackage[a4paper,margin=0.73in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{lmodern,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
-\definecolor{accent}{HTML}{315B8A}
+\usepackage{newtxtext,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
 \definecolor{link}{HTML}{5B4F7A}
 \hypersetup{colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,pdfauthor={Phurailatpam Hemantakumar}}
-\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
-\titleformat{\section}{\normalsize\bfseries\color{accent}}{}{0pt}{}
-\titlespacing*{\section}{0pt}{6pt}{3pt}
+
 \setlist[itemize]{leftmargin=16pt,itemsep=2pt,topsep=3pt,parsep=0pt}
-\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phurailatpam Hemantakumar}\fancyhead[R]{\small\documenttype}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
-\newcommand{\firstheading}[2]{\thispagestyle{plain}{\LARGE\bfseries\color{accent}#1}\par\vspace{3pt}{#2}\par\vspace{4pt}{\color{accent}\hrule}\vspace{8pt}}
 \newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}#1&#2\end{tabularx}\par}
-\newcommand{\contact}{\href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\quad|\quad +852 9867 8178\quad|\quad\href{https://hemantaph.com}{hemantaph.com}\\Department of Physics, The Chinese University of Hong Kong}
-\renewcommand{\documenttype}{Selection criteria}
 \hypersetup{pdftitle={Response to key selection criteria | Monash OzGrav 698908}}
-\setlength{\parskip}{5pt}
+\newcommand{\applicationType}{Selection criteria}
+\input{../application_layout}
+\setlength{\parskip}{1.5pt}
 \begin{document}
-\firstheading{Response to key selection criteria}{Phurailatpam Hemantakumar\quad|\quad Research Fellow -- Gravitational Wave Discovery (OzGrav)\\Monash University, Job No. 698908\quad|\quad 21 November 2026}
+\applicationHeader{Response to key selection criteria \enspace\textbar\enspace Research Fellow -- Gravitational Wave Discovery (OzGrav)\\Monash University, Job No. 698908\quad|\quad 21 November 2026}
 
 \section*{1. A doctoral qualification in the relevant discipline or a closely related field}
 I have completed the research and examination requirements for a PhD in Physics at The Chinese University of Hong Kong (CUHK), supervised by Dr Otto Akseli Hannuksela. My thesis, \textit{Statistical and Data Analysis of Eccentric and Lensed Gravitational Waves}, investigates statistical predictions for gravitational-wave (GW) lensing and the modelling and inference of eccentric compact-binary signals. The formal degree award is expected in December 2026. My earlier qualifications are an M.Sc. in Physics from IIT Bombay and a B.Sc. (Hons.) in Physics from the University of Delhi.
 
 \section*{2. Experience in gravitational-wave astronomy, general relativity, or high-energy astrophysics (or a closely related field)}
-My research is in GW astronomy, particularly strong gravitational lensing, compact-binary populations, signal detectability, and waveform modelling. I lead development of \href{https://ler.hemantaph.com/}{\texttt{ler}}, which models lensed and unlensed compact-binary populations and propagates source, lens, and detector selection into detectable-event forecasts. I also lead development of \href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}} for efficient signal-to-noise ratio and detection-probability calculations. As a member of the LIGO Scientific Collaboration, I contribute lensing statistics to analyses of observed events and LVK population studies.
+My research is in GW astronomy, particularly strong gravitational lensing, compact-binary populations, signal detectability, and waveform modelling. I lead development of \href{https://ler.hemantaph.com/}{\texttt{ler}}, which models lensed and unlensed compact-binary populations and propagates source, lens, and detector selection into detectable-event forecasts. I also lead development of \href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}} for efficient signal-to-noise ratio and detection-probability calculations. As a member of the LIGO--Virgo--KAGRA (LVK) Collaboration, I contribute lensing statistics to analyses of observed events and LVK population studies.
 
 I co-developed \texttt{TaylorF2Ecck}, an analytic post-Newtonian model for low-eccentricity inspirals, implemented it in a \texttt{LALSuite} fork, and performed Bayesian parameter estimation for GW170817 and GW190425. Related work investigated the eccentricity--line-of-sight-acceleration degeneracy for GW190814. This work combines general-relativistic signal modelling, detector time-series analysis, and Bayesian inference.
 
@@ -51,7 +45,7 @@ I have written and co-written refereed articles, software papers, scientific doc
 I have taught scientific Python at a CUHK summer school and conducted GW data-analysis workshops in India. These activities require adapting technical explanations to participants with different levels of experience, and responding constructively to questions and feedback.
 
 \section*{7. Awareness of confidentiality, privacy and appropriate information handling}
-Work within the LIGO Scientific Collaboration and multi-institutional research projects requires a clear distinction between public results and internal or unpublished analyses. I understand the importance of respecting collaboration review and release procedures, appropriately restricting circulation of non-public material, and giving due credit to colleagues. My software work similarly requires attention to code provenance, reproducible research outputs, and responsible management of shared research materials.
+Work within the LVK Collaboration and multi-institutional research projects requires a clear distinction between public results and internal or unpublished analyses. I understand the importance of respecting collaboration review and release procedures, appropriately restricting circulation of non-public material, and giving due credit to colleagues. My software work similarly requires attention to code provenance, reproducible research outputs, and responsible management of shared research materials.
 
 In a Monash appointment, I would follow applicable University and OzGrav requirements for information security, confidentiality, privacy, data access, and publication approval, seeking advice when the status of information is uncertain. I would not disclose unpublished collaborator results or restricted materials without the appropriate permissions.
 

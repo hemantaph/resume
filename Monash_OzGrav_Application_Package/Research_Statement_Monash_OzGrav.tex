@@ -1,25 +1,20 @@
 \documentclass[11pt]{article}
-\newcommand{\documenttype}{Document}
 \usepackage[a4paper,margin=0.85in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{lmodern,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
-\definecolor{accent}{HTML}{315B8A}
+\usepackage{newtxtext,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
 \definecolor{link}{HTML}{5B4F7A}
 \hypersetup{colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,pdfauthor={Phurailatpam Hemantakumar}}
-\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
-\titleformat{\section}{\large\bfseries\color{accent}}{}{0pt}{}
-\titlespacing*{\section}{0pt}{10pt}{5pt}
+
 \setlist[itemize]{leftmargin=16pt,itemsep=2pt,topsep=3pt,parsep=0pt}
-\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small Phurailatpam Hemantakumar}\fancyhead[R]{\small\documenttype}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
-\newcommand{\firstheading}[2]{\thispagestyle{plain}{\LARGE\bfseries\color{accent}#1}\par\vspace{3pt}{#2}\par\vspace{4pt}{\color{accent}\hrule}\vspace{8pt}}
 \newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}#1&#2\end{tabularx}\par}
-\newcommand{\contact}{\href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\quad|\quad +852 9867 8178\quad|\quad\href{https://hemantaph.com}{hemantaph.com}\\Department of Physics, The Chinese University of Hong Kong}
-\renewcommand{\documenttype}{Research statement}
 \hypersetup{pdftitle={Research interests and plan | Monash OzGrav}}
-\setlength{\parskip}{5pt}
+\newcommand{\applicationType}{Research statement}
+\input{../application_layout}
+\setlength{\parskip}{1.5pt}
 \begin{document}
-\firstheading{Research interests and proposed directions}{Phurailatpam Hemantakumar\quad|\quad Monash OzGrav Research Fellow (698908)}
+\applicationHeader{Research interests and proposed directions \enspace\textbar\enspace Monash OzGrav Research Fellow (698908)}
+
 \textbf{Research focus.} Gravitational-wave source populations, Bayesian inference and detector selection; strong gravitational lensing; eccentric compact-binary waveforms; efficient methods for large-scale population simulation.
 
 My research connects astrophysical source models to signals observed by gravitational-wave (GW) detectors. I develop analytical and computational models, use them in Monte Carlo populations and Bayesian analyses, and test the reliability of resulting astrophysical conclusions. At Monash's OzGrav node, I would pursue two connected directions: population inference and lensing statistics, and waveform-based inference of compact-binary dynamics. These projects use my existing tools while creating natural opportunities for collaboration on GW source astrophysics, search sensitivity, and tests of gravity.

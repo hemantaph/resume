@@ -1,9 +1,11 @@
 \documentclass[11pt]{article}
-\newcommand{\documenttype}{Curriculum vitae}
 \input{style}
-\setlength{\parskip}{3pt}
+\newcommand{\applicationType}{Curriculum vitae}
+\input{../application_layout}
+\setlength{\parskip}{1.5pt}
 \begin{document}
-\firstheading{Phurailatpam Hemantakumar}{\contact\\\href{https://github.com/hemantaph}{github.com/hemantaph}}
+\applicationHeader[\separator +852 9867 8178]{}
+
 \section*{Education}
 \dated{\textbf{PhD in Physics}, The Chinese University of Hong Kong}{2020--2026}
 Thesis: \textit{Statistical and Data Analysis of Eccentric and Lensed Gravitational Waves}.\\
@@ -21,8 +23,8 @@ Supervisor: Otto Akseli Hannuksela. Degree award expected December 2026.
 
 \textbf{Binary population synthesis (familiarity).} Reproduced results from \href{https://arxiv.org/abs/2405.01623}{Boesky et al. (2024)} using \href{https://compas.science/}{COMPAS} for a \href{https://docs.google.com/presentation/d/1WBn-nu949xdn9oGZe1GgIlbHsQ_ZBelahJA6aSFyVq0/edit}{journal club presentation} on BBH merger rates, metallicity and delay times.
 \section*{LVK/GRASP commitments and service}
-LIGO Scientific Collaboration member. LVK/GRASP commitments: project leadership, development, testing, documentation, and user support for \texttt{ler}, including ISR-weighted work towards GWTC-6 and GWTC-7; continued \texttt{gwsnr} development and support. Planned GRASP activities also include eccentric waveform development and implementation.
-\newpage
+LIGO--Virgo--KAGRA (LVK) Collaboration member. LVK/GRASP commitments: project leadership, development, testing, documentation, and user support for \texttt{ler}, including ISR-weighted work towards GWTC-6 and GWTC-7; continued \texttt{gwsnr} development and support. Planned GRASP activities also include eccentric waveform development and implementation.
+
 \section*{Computational and statistical methods}
 \textbf{Programming:} Python, C, C++, Fortran, Mathematica; NumPy, SciPy, Numba, JAX, MLX.\\
 \textbf{Methods:} Monte Carlo simulation, importance and rejection sampling, numerical integration, interpolation, Bayesian parameter estimation and model comparison, nested sampling, selection effects, and parallel CPU/GPU computation. \texttt{LALSuite}, \texttt{bilby}, Git, Linux, and \LaTeX.

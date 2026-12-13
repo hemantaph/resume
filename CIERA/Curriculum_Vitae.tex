@@ -1,0 +1,207 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.78in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,microtype,amsmath,amssymb,xcolor,hyperref,enumitem,titlesec,fancyhdr}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Phurailatpam Hemantakumar}}
+
+\setlist[itemize]{leftmargin=15pt,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=20pt,itemsep=3pt,topsep=3pt}
+\newcommand{\ler}{\href{https://ler.hemantaph.com/}{\texttt{ler}}}
+\newcommand{\gwsnr}{\href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}}}
+\hypersetup{pdftitle={Curriculum vitae | Phurailatpam Hemantakumar}}
+\newcommand{\pub}[3]{\item #1. \textit{#2}. #3}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\applicationType}{Curriculum vitae}
+\input{../application_layout}
+\renewcommand{\applicant}{Phurailatpam Hemantakumar (Hemanta)}
+\setlength{\parskip}{2pt}
+\begin{document}
+\applicationHeader[\separator +852 9867 8178]{}
+
+\section{Research interests}
+Compact-binary populations and merger rates; gravitational-wave detectability and selection effects; strong gravitational-wave lensing; post-Newtonian eccentric waveform modelling; Bayesian gravitational-wave data analysis; scientific software development.
+\section{Education}
+\textbf{The Chinese University of Hong Kong (CUHK)} \hfill Aug 2020 -- Nov 2026\\
+PhD in Physics. All research, examination and programme requirements completed; formal degree award expected 31 March 2027.\\
+Thesis: \href{https://drive.google.com/file/d/1a42FGEO63S-GkCoQ15Y05ywtpIvfqjB8/view?usp=sharing}{\textit{Statistical and Data Analysis of Eccentric and Lensed Gravitational Waves}}.\\
+Supervisor: Otto Akseli Hannuksela.
+
+\textbf{Indian Institute of Technology Bombay}, Mumbai, India \hfill Jul 2016 -- May 2018\\
+M.Sc. in Physics.
+
+\textbf{Hindu College, University of Delhi}, Delhi, India \hfill Jul 2012 -- May 2015\\
+B.Sc. (Hons.) in Physics.
+\section{Research projects and contributions}
+\textbf{Strong GW lensing statistics.} Lensed GWs can probe distant compact binaries, lens populations, and cosmology; interpreting them requires reliable rates and population priors that include lensing and detector selection. Lead developer and maintainer of \ler, a Monte Carlo framework for simulating detectable strongly lensed and unlensed GW populations and event rates (\href{https://doi.org/10.21105/joss.07420}{JOSS 11, 7420, 2026}). With Otto Hannuksela, Anupreeta More, David Keitel, Chris Van Den Broeck and other collaborators, implemented source and lens population models, elliptical power-law lenses with external shear, semi-analytical lens-equation solvers, numerical cross-sections and optical depths, and detector-selection effects. Provided population statistics for O3 lensing follow-up, subthreshold counterpart searches and the rate and time-delay terms in Bayesian strong-lensing posterior odds. Implemented uncertainty propagation for population hyperparameters and finite Monte Carlo sampling; further analysis is ongoing.
+
+\vspace{5pt}
+\textbf{BBH merger histories.} Detectable strongly lensed GWs preferentially originate from higher redshifts than detectable unlensed GWs. With Chunglee Kim and Jiyun Park, I am modelling the BBH merger rate density using the cosmic star-formation history, metallicity-dependent formation efficiency and the distribution of delays between progenitor formation and merger to predict the rates and population properties of detectable strongly lensed GWs.
+
+\vspace{5pt}
+\textbf{Signal-to-noise ratio and detection probability.} Efficient SNR and detection probability calculations make large population simulations and repeated rate estimates computationally practical. Lead developer and maintainer of \gwsnr\ with Otto Hannuksela (\arx{2412.09888}). Implemented partial-scaling interpolation, parallel noise-weighted inner-product calculations and neural-network methods for efficient SNR and detectability estimates. Maintain code and documentation and provide user support for both packages.
+
+\vspace{5pt}
+\textbf{Eccentric GW waveform modelling and Bayesian data analysis.} Residual orbital eccentricity probes compact binary formation channels. With Achamveedu Gopakumar, Maria Haney, Tjonnie Li and Srishti Tiwari, developed \texttt{TaylorF2Ecck}, a frequency-domain inspiral approximant for nonspinning compact binaries with low eccentricity ($e_0<0.1$ at 20 Hz), with leading-order eccentricity contributions through 3PN phase and quadrupolar amplitude. Implemented the waveform in C in a fork of \texttt{LALSuite}; performed Bayesian analyses of GW170817 and GW190425 and injection studies. Found no evidence for measurable eccentricity or detectable effects of periastron advance and additional harmonics in these events; investigated regimes of distinguishability and bias in mass-ratio inference from insufficient PN phasing accuracy (\href{https://doi.org/10.1103/94fx-wnjx}{PRD 114, 063003, 2026}).
+\newpage
+\section{Research projects and contributions (continued)}
+\textbf{Line-of-sight acceleration (LOSA).} LOSA and residual eccentricity produce leading-order GW phase corrections with similar frequency dependence. With Lalit Pathak and Achamveedu Gopakumar, we investigated the degeneracy between eccentricity and LOSA in GW190814. Contributions: waveform implementation, match tests, parameter estimation and interpretation. Using \texttt{IMRPhenomXPHM} with leading-order LOSA and eccentricity corrections, found a strong correlation between the parameters but no significant Bayesian evidence for either effect relative to the baseline waveform (\href{https://doi.org/10.3847/1538-4357/ae9cae}{ApJ 1009, 214, 2026}).
+
+\vspace{5pt}
+\textbf{Multimessenger lensing.} With Anupreeta More, we used \ler\ and \gwsnr\ to develop detectability forecasts for GW counterparts to strongly lensed short GRBs and GRB counterparts to strongly lensed BNS GW signals (\href{https://doi.org/10.1098/rsta.2024.0127}{Phil. Trans. R. Soc. A, 2025}). Lensed short GRBs could guide searches for GW counterparts below standard detection thresholds.
+
+\vspace{5pt}
+\textbf{Short GRB lensing search.} With Otto Akseli Hannuksela, Albert Kong and other collaborators, we are investigating possible strong lensing of short GRBs to identify candidates for targeted GW follow-up.
+\section{Planned research and LVK commitments}
+\begin{itemize}
+\item Constrain BBH merger histories using GW catalogues, compare inferred merger rate densities with binary population synthesis predictions and propagate these uncertainties into lensing forecasts.
+\item Calibrate \texttt{gwsnr} detection probabilities against GWTC injection catalogues, extend waveform support and improve computational performance.
+\item Continue ISR-weighted \texttt{ler} work towards GWTC-6 and GWTC-7: updated rates and population priors for lensing candidate validation and hypothesis testing, and forecasts for four-image systems and sources near caustics.
+\item Quantify lensing-rate and posterior-odds uncertainties; extend statistics to field-binary and Population III BBH populations and galaxy-cluster lenses with collaborators; investigate strong-lensing cosmography using simulated catalogues.
+\item Contribute to collaborative eccentric waveform development including spin and higher-order eccentricity corrections; pursue official \texttt{LALSuite} integration. Extend LOSA studies to additional events.
+\item Continue our search for strongly lensed short GRBs and explore Bayesian methods for multimessenger detection.
+\end{itemize}
+\section{Technical skills}
+\textbf{Scientific programming:} Python, C, C++, Mathematica; JAX and Apple MLX for CPU/GPU optimisation; Git and \LaTeX. Development, validation, maintenance and documentation of \texttt{ler} and \texttt{gwsnr}; waveform implementation in a \texttt{LALSuite} fork; GW Bayesian parameter estimation with \texttt{bilby}.
+
+\textbf{Statistical and numerical methods:} Monte Carlo simulation, importance and rejection sampling, numerical integration, interpolation, Bayesian parameter estimation and model comparison, nested sampling; artificial neural networks for GW detectability estimates.
+
+\textbf{Additional tools:} Fortran, CERN ROOT, HEALPix; macOS, Linux and Windows.
+\section{Research internship}
+\textbf{Karlsruhe Institute of Technology (KIT), Germany} \hfill May -- Jul 2017\\
+Studying anisotropy in cosmic rays using the Alpha Magnetic Spectrometer (AMS-02), with Kai Fabian Bindel (supervised by Wim de Boer). Analysed helium and carbon events from the first five years of AMS-02 data in C++, including differential rates across energy ranges and spatial distributions using HEALPix.
+\newpage
+\section{Publications: individual and small-team work}
+Asterisks (*) identify three representative publications selected for this application. Collaboration publications follow in a separate section.
+\begin{enumerate}[itemsep=1pt,parsep=0pt]
+\pub{L. Pathak, H. Phurailatpam, A. Gopakumar}{On the Presence of a Tertiary Compact Object in GW190814}{ApJ 1009, 214 (2026). \href{https://doi.org/10.3847/1538-4357/ae9cae}{DOI}. \arx{2605.21955}. Contribution: waveform implementation, match tests, parameter estimation and interpretation.}
+\pub{* H. Phurailatpam et al.}{Constraining initial orbital eccentricity of inspiral-dominated gravitational-wave events with an analytic approximant}{Phys. Rev. D 114, 063003 (2026). \href{https://doi.org/10.1103/94fx-wnjx}{DOI}. \arx{2508.12697}. Lead author; waveform implementation, Bayesian inference and injection studies.}
+\pub{* H. Phurailatpam et al.}{ler: LVK (LIGO-Virgo-KAGRA collaboration) event (compact-binary mergers) rate calculator and simulator}{JOSS 11, 7420 (2026). \href{https://doi.org/10.21105/joss.07420}{DOI}. \arx{2407.07526}. Lead developer, project leader, maintainer and manuscript author.}
+\pub{O. A. Hannuksela et al.}{Strong Gravitational-wave Lensing Posterior Odds}{ApJ 1002, 42 (2026). \href{https://doi.org/10.3847/1538-4357/ae5816}{DOI}. \arx{2510.15463}. Provided lensing-population statistics for rate and time-delay terms.}
+\pub{L. Uronen, T. Li, J. Janquart, H. Phurailatpam, J. Poon, T. Collett, L. Koopmans, O. Hannuksela}{Joint Bayesian Source and Lens Reconstruction for Multi-messenger Binary Black Holes}{Preprint (2026); submitted to MaxEnt 2025 proceedings. \arx{2603.09794}.}
+\pub{L. C. Y. Ng et al.}{Uncovering faint lensed gravitational-wave signals and reprioritizing their follow-up analysis using galaxy lensing forecasts with detected counterparts}{MNRAS 540, 2937--2951 (2025). \href{https://doi.org/10.1093/mnras/staf874}{DOI}. \arx{2403.16532}. Lensing forecasts and mentoring.}
+\pub{A. More, H. Phurailatpam}{Gravitational lensing: towards combining the multi-messengers}{Phil. Trans. R. Soc. A 383, 20240127 (2025). \href{https://doi.org/10.1098/rsta.2024.0127}{DOI}. \arx{2502.02536}. GW/GRB counterpart detectability forecasts.}
+\pub{G. P. Smith et al.}{Multi-messenger gravitational lensing}{Phil. Trans. R. Soc. A 383, 20240134 (2025). \href{https://doi.org/10.1098/rsta.2024.0134}{DOI}. \arx{2503.19973}.}
+\pub{L. E. Uronen et al.}{Finding black holes: an unconventional multi-messenger}{Phil. Trans. R. Soc. A 383, 20240152 (2025). \href{https://doi.org/10.1098/rsta.2024.0152}{DOI}. \arx{2406.14257}. Mentoring and coauthorship.}
+\pub{J. Janquart et al.}{What is the nature of GW230529? An exploration of the gravitational lensing hypothesis}{MNRAS 537, 1001--1014 (2025). \href{https://doi.org/10.1093/mnras/staf049}{DOI}. \arx{2409.07298}. Lensing statistics for the BNS interpretation.}
+\pub{* H. Phurailatpam, O. A. Hannuksela}{gwsnr: A Python package for efficient signal-to-noise ratio calculations of gravitational waves}{Preprint (2024, revised 2026). \arx{2412.09888}. Lead developer, project leader, maintainer and manuscript author.}
+\pub{I. Gupta et al.}{Characterizing gravitational wave detector networks: from A$^\sharp$ to cosmic explorer}{Class. Quantum Grav. 41, 245001 (2024). \href{https://doi.org/10.1088/1361-6382/ad7b99}{DOI}. \arx{2307.10421}. Lensing statistics and forecasts.}
+\pub{J. Janquart et al.}{Follow-up analyses to the O3 LIGO--Virgo--KAGRA lensing searches}{MNRAS 526, 3832--3860 (2023). \href{https://doi.org/10.1093/mnras/stad2909}{DOI}. \arx{2306.03827}. Lensing-population statistics, magnification ratios and time delays.}
+\pub{M. Evans et al.}{Cosmic Explorer: A Submission to the NSF MPSAC ngGW Subcommittee}{White paper (2023). \arx{2306.13745}. Lensing statistics and forecasts.}
+\pub{S. Tiwari et al.}{Ready-to-use Fourier domain templates for compact binaries inspiraling along moderately eccentric orbits}{Phys. Rev. D 99, 124008 (2019). \href{https://doi.org/10.1103/PhysRevD.99.124008}{DOI}. \arx{1905.07956}. Parallel waveform calculations, Mathematica cross-checks and manuscript contributions.}
+\pub{Bhuvnesh, H. Phurailatpam}{Measurement of Time Period of A Simple Pendulum using an Electronic Circuit}{IJERT, NCETRASECT--2015, Vol. 3, Issue 23 (2015 proceedings; online 2018). \href{https://www.ijert.org/measurement-of-time-period-of-a-simple-pendulum-using-an-electronic-circuit}{Publisher}. Laser circuit and manuscript.}
+\pub{H. Phurailatpam}{In the Realm of Bose: The Diary of a Teenager's Brief Sojourn at Bose Institute}{Bose Institute, Kolkata (2012), ISBN 978-93-83170-03-6. Sole author; editorial credit: Gautam Basu.}
+\end{enumerate}
+\newpage
+\section{Teaching and research mentoring}
+\textbf{Teaching assistant, CUHK:} General Physics for Engineers (2020); Astronomy (2020--2022); Engineering Physics: Mechanics and Thermodynamics (2021).
+\begin{itemize}
+\item Jiyun Park (PhD, Ewha Womans University): BBH merger-rate densities informed by cosmic star formation and GW lensing rates (Oct 2026--present).
+\item Jihwan Park (M.Sc., Ewha Womans University): prediction of GW lensing rates (Jan--May 2026).
+\item Lisa (Yiwei Li), CUHK SURIP: \texttt{ler} statistics and documentation, and ongoing galaxy-cluster lensing research (May--Jun 2024).
+\item Brian Hiu Yeung Cheng, CUHK SURE programme (Apr--Jun 2024).
+\item Laura E. Uronen: guidance during first semester of PhD; coauthored study \arx{2406.14257} (Aug--Oct 2023).
+\item Leo C. Y. Ng, CUHK SURE: lensing forecasts; coauthored study \arx{2403.16532} (Feb--Jun 2023).
+\end{itemize}
+\section{Awards and fellowships}
+\begin{itemize}
+\item Invited-talk honorarium, GWnext 2022 (Jan 2022).
+\item Postgraduate studentship, CUHK Department of Physics (2020).
+\item Karlsruhe House of Young Scientists internship grant and IEKP/KIT internship certificate (2017).
+\item DST INSPIRE Fellowship, Government of India (2012--2016).
+\item State Merit Scholarship, Higher Education Manipur (2012--2015).
+\end{itemize}
+\section{Selected presentations and scientific outreach}
+\begin{itemize}
+\item Resource person, Introductory Workshop on Gravitational Wave Data Analysis, ICARD, Manipur University (Oct 2026).
+\item Seminar, ``Constraining Gravitational-Wave Events'', RIST Popular Talk 76, Manipur University (Oct 2026).
+\item Seminar, ``Detectable Strongly Lensed Gravitational Waves: Populations, Rates, and Selection Effects'', IUCAA, Pune (Sep 2026).
+\item Poster on TaylorF2Ecck, LVK Collaboration Meeting, Pune (Sep 2026).
+\item Presentation, ``Python Foundations for Scientific Problem Solving'', CUHK SURIP Summer School (Jun 2026).
+\item Short talk on \texttt{ler}, East-Asia Gravitational-Wave Science Workshop, Nagoya (Dec 2025).
+\item Resource person, GW Data Analysis Workshop, Manipur University; three GW seminars at Dhanamanjuri University (Nov 2025).
+\item Poster on \texttt{ler}, The Future of Gravitational-Wave Astronomy, Bengaluru (Oct 2025).
+\item Poster on TaylorF2Ecck, APCTP Workshop on Gravitational Waves, Taipei (Apr 2025).
+\item Posters on \texttt{ler}, Rubin strong lensing workshop, Oxford, and Multi-messenger gravitational lensing scientific meeting, Manchester (Mar 2024).
+\item Talks on GW lensing forecasts, Cosmic Frontiers, CUHK (Nov 2023), and YGA2023, CityU (Aug 2023); poster, LVK Meeting, Toyama (Sep 2023).
+\item Invited talk on eccentricity and subdominant harmonics in GW parameter estimation, 6th Workshop on Gravitational Waves, Seoul National University (Nov 2022).
+\item Invited talk on nested sampling and Bilby parameter estimation, GWnext 2022 (Jan 2022).
+\end{itemize}
+\newpage
+\section{LVK collaboration publications}
+The following list reproduces the titles and arXiv identifiers in my \href{https://github.com/hemantaph/resume/blob/main/LVK_resume_common/LVK_Collaboration_Publications.pdf}{collaboration publication list dated 15 November 2026}. It includes collaboration-authored papers listing me as an author; no individual contribution is implied. The LIGO-only detector-design paper is identified separately. Links provide complete bibliographic and author information.
+\textbf{Refereed publications}
+\begin{enumerate}[itemsep=2pt]
+\item Constraints on ultralight bosons from merging binary and remnant black holes observed during the second and third parts of the fourth LIGO-Virgo-KAGRA observing run. \arx{2608.11620}.
+\item Sub-torque-balance Upper Limits on Continuous Gravitational Waves from Scorpius X-1. \arx{2607.07765}.
+\item GW240925 and GW250207: Astrophysical Calibration of Gravitational Wave Detectors. \arx{2605.11703}.
+\item Narrowband Searches for Continuous Gravitational Waves from known Pulsars in the First Two Parts of the Fourth LIGO--Virgo--KAGRA Observing Run. \arx{2603.25938}.
+\item Searches for Continuous Gravitational Waves from Supernova Remnants in the First Part of the LIGO-Virgo-KAGRA Fourth Observing Run. \arx{2603.25808}.
+\item Deep Search for Joint Sources of Gravitational Waves and High-energy Neutrinos with IceCube during the Third Observing Run of LIGO and Virgo. \arx{2601.07595}.
+\item Constraints on Gravitational Waves from the 2024 Vela Pulsar Glitch. \arx{2512.17990}.
+\item GWTC-4.0: Searches for Gravitational-wave Lensing Signatures. \arx{2512.16347}.
+\item Search for planetary-mass ultracompact binaries using data from the first part of the LIGO--Virgo--KAGRA fourth observing run. \arx{2511.19911}.
+\item Direct Multimodel Dark Matter Search with Gravitational-Wave Interferometers Using Data from the First Part of the Fourth LIGO-Virgo-KAGRA Observing Run. \arx{2510.27022}.
+\item Cosmological and High-Energy Physics Implications from Gravitational-Wave Background Searches in LIGO-Virgo-KAGRA's O1--O4a Runs. \arx{2510.26848}.
+\item Directional search for persistent gravitational waves: Results from the first part of LIGO-Virgo-KAGRA's fourth observing run. \arx{2510.17487}.
+\item Black Hole Spectroscopy and Tests of General Relativity with GW250114. \arx{2509.08099}.
+\item Directed searches for gravitational waves from ultralight vector boson clouds around merger remnant and galactic black holes during the first part of the fourth LIGO-Virgo-KAGRA observing run. \arx{2509.07352}.
+\item GW230814: Investigation of a Loud Gravitational-wave Signal Observed with a Single Detector. \arx{2509.07348}.
+\item GWTC-4.0: Constraints on the Cosmic Expansion Rate and Modified Gravitational-wave Propagation. \arx{2509.04348}.
+\item Upper limits on the isotropic gravitational-wave background from the first part of LIGO, Virgo, and KAGRA's fourth observing run. \arx{2508.20721}.
+\item GWTC-4.0: Population Properties of Merging Compact Binaries. \arx{2508.18083}.
+\item GWTC-4.0: Updating the Gravitational-Wave Transient Catalog with Observations from the First Part of the Fourth LIGO-Virgo-KAGRA Observing Run. \arx{2508.18082}.
+\item GWTC-4.0: Methods for Identifying and Characterizing Gravitational-wave Transients. \arx{2508.18081}.
+\item Open Data from LIGO, Virgo, and KAGRA through the First Part of the Fourth Observing Run. \arx{2508.18079}.
+\item All-sky search for long-duration gravitational-wave transients in the first part of the fourth LIGO-Virgo-KAGRA observing run. \arx{2507.12282}.
+\item GW241011 and GW241110: Exploring Binary Formation and Fundamental Physics with Asymmetric, High-spin Black Hole Coalescences. \arx{2510.26931}.
+\item GW250114: Testing Hawking's Area Law and the Kerr Nature of Black Holes. \arx{2509.08054}.
+\item GWTC-4.0: An Introduction to Version 4.0 of the Gravitational-Wave Transient Catalog. \arx{2508.18080}.
+\item All-sky search for short gravitational-wave bursts in the first part of the fourth LIGO-Virgo-KAGRA observing run. \arx{2507.12374}.
+\item GW231123: A Binary Black Hole Merger with Total Mass 190--265 M$_{\odot}$. \arx{2507.08219}.
+\item Search for Continuous Gravitational Waves from Known Pulsars in the First Part of the Fourth LIGO-Virgo-KAGRA Observing Run. \arx{2501.01495}.
+\item Search for Gravitational Waves Emitted from SN 2023ixf. \arx{2410.16565}.
+\item Swift-BAT GUANO Follow-up of Gravitational-wave Triggers in the Third LIGO--Virgo--KAGRA Observing Run. \arx{2407.12867}.
+\item Tests of General Relativity with GWTC-3. \arx{2112.06861}.
+\item A Search Using GEO600 for Gravitational Waves Coincident with Fast Radio Bursts from SGR 1935+2154. \arx{2410.09151}.
+\item Observation of Gravitational Waves from the Coalescence of a 2.5--4.5 M $_{\odot}$ Compact Object and a Neutron Star. \arx{2404.04248}.
+\item Ultralight vector dark matter search using data from the KAGRA O3GK run. \arx{2403.03004}.
+\item A Joint Fermi-GBM and Swift-BAT Analysis of Gravitational-wave Candidates from the Third Gravitational-wave Observing Run. \arx{2308.13666}.
+\item Search for Eccentric Black Hole Coalescences during the Third Observing Run of LIGO and Virgo. \arx{2308.03822}.
+\item Search for Gravitational-lensing Signatures in the Full Third Observing Run of the LIGO--Virgo Network. \arx{2304.08393}.
+\item Search for Gravitational-wave Transients Associated with Magnetar Bursts in Advanced LIGO and Advanced Virgo Data from the Third Observing Run. \arx{2210.10931}.
+\item Open Data from the Third Observing Run of LIGO, Virgo, KAGRA, and GEO. \arx{2302.03676}.
+\item Search for subsolar-mass black hole binaries in the second part of Advanced LIGO's and Advanced Virgo's third observing run. \arx{2212.01477}.
+\item Constraints on the Cosmic Expansion History from GWTC--3. \arx{2111.03604}.
+\item Model-based Cross-correlation Search for Gravitational Waves from the Low-mass X-Ray Binary Scorpius X-1 in LIGO O3 Data. \arx{2209.02863}.
+\item Search for continuous gravitational wave emission from the Milky~Way center in O3 LIGO-Virgo data. \arx{2204.04523}.
+\item First joint observation by the underground gravitational-wave detector KAGRA with GEO 600. \arx{2203.01270}.
+\item Search for gravitational waves from Scorpius X-1 with a hidden Markov model in O3 LIGO data. \arx{2201.10104}.
+\item All-sky search for continuous gravitational waves from isolated neutron stars using Advanced LIGO and Advanced Virgo O3 data. \arx{2201.00697}.
+\item All-sky search for gravitational wave emission from scalar boson clouds around spinning black holes in LIGO O3 data. \arx{2111.15507}.
+\item Searches for Gravitational Waves from Known Pulsars at Two Harmonics in the Second and Third LIGO-Virgo Observing Runs. \arx{2111.13106}.
+\end{enumerate}
+\textbf{Preprints and other collaboration papers}
+\begin{enumerate}[itemsep=2pt]
+\item Search for Compact Binary Coalescences with Sub-solar Mass Components in Data from the Second Part of LIGO-Virgo-KAGRA's Fourth Observing Run. \arx{2610.20276}.
+\item Updated Upper Limits on the Isotropic Gravitational-Wave Background from LIGO, Virgo, and KAGRA Data through April 2025. \arx{2608.23477}.
+\item LIGO A$^\sharp$: Detector Design and Science Prospects Beyond A+ (LIGO-only). \arx{2608.11673}.
+\item GWTC-5.0: Tests of General Relativity. \arx{2607.19293}.
+\item GWTC-5.0: Constraints on the Cosmic Expansion Rate and Modified Gravitational-wave Propagation. \arx{2605.27227}.
+\item GWTC-5.0: Population Properties of Merging Compact Binaries. \arx{2605.27226}.
+\item GWTC-5.0: Observations from the Second Part of the Fourth LIGO-Virgo-KAGRA Observing Run and Updates to the Gravitational-Wave Transient Catalog. \arx{2605.27225}.
+\item GWTC-5.0: Methods for Identifying and Characterizing Gravitational-wave Transients. \arx{2605.27224}.
+\item GWTC-5.0: An Introduction to Version 5.0 of the Gravitational-Wave Transient Catalog. \arx{2605.27223}.
+\item Open Data from LIGO, Virgo, and KAGRA through the Second Part of the Fourth Observing Run. \arx{2605.27090}.
+\item Searches for Binary Mergers with Sub-solar Mass Components in Data from the First Part of LIGO--Virgo--KAGRA's Fourth Observing Run. \arx{2605.05444}.
+\item GWTC-4.0: Tests of General Relativity. III. Tests of the Remnants. \arx{2603.19021}.
+\item GWTC-4.0: Tests of General Relativity. II. Parameterized Tests. \arx{2603.19020}.
+\item GWTC-4.0: Tests of General Relativity. I. Overview and General Tests. \arx{2603.19019}.
+\item All-sky Searches for Continuous Gravitational Waves from Isolated Neutron Stars in the Data from the First Part of the Fourth LIGO-Virgo-KAGRA Observing Run. \arx{2603.14168}.
+\item All-sky search for continuous gravitational-wave signals from unknown neutron stars in binary systems in the first part of the fourth LIGO-Virgo-KAGRA observing run. \arx{2511.16863}.
+\end{enumerate}
+\section{Referees}
+\textbf{Otto Akseli Hannuksela} (PhD supervisor), CUHK; \href{mailto:oahannuksela@cuhk.edu.hk}{oahannuksela@cuhk.edu.hk}.\\
+\textbf{Achamveedu Gopakumar} (collaborator), TIFR; \href{mailto:gopu@tifr.res.in}{gopu@tifr.res.in}.\\
+\textbf{Tjonnie Li} (collaborator), KU Leuven; \href{mailto:tjonnie.li@kuleuven.be}{tjonnie.li@kuleuven.be}.\\
+\textbf{Chunglee Kim} (collaborator), Ewha Womans University; \href{mailto:chunglee.kim@ewha.ac.kr}{chunglee.kim@ewha.ac.kr}.
+\end{document}

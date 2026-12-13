@@ -2,23 +2,14 @@
 \usepackage[a4paper,hmargin=0.70in,vmargin=0.65in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{lmodern,amsmath,amssymb,microtype,xcolor,titlesec,fancyhdr,hyperref}
-\definecolor{accent}{HTML}{315B8A}
+\usepackage{newtxtext,amsmath,amssymb,microtype,xcolor,titlesec,fancyhdr,hyperref}
 \hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,citecolor=accent,pdfauthor={Phurailatpam Hemantakumar},pdftitle={Research statement | Johns Hopkins University}}
-\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
-\titleformat{\section}{\fontsize{12}{14.4}\selectfont\sffamily\bfseries\color{accent}}{\thesection.}{0.5em}{}
-\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection.}{0.5em}{}
-\titlespacing*{\section}{0pt}{7pt}{3pt}
-\titlespacing*{\subsection}{0pt}{5pt}{2pt}
-\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}\fancyhead[R]{\small Research statement | Johns Hopkins University}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
-\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\newcommand{\applicationType}{Research statement}
+\input{../application_layout}
+\renewcommand{\specialty}{\separator Gravitational-wave Physics}
 \begin{document}
-\setlength{\baselineskip}{12.7pt}\clubpenalty=10000\widowpenalty=10000
-\thispagestyle{plain}\begingroup\setlength{\parskip}{0pt}
-{\fontsize{24.88}{30}\selectfont\sffamily\bfseries\color{accent}\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}\par\vspace{2pt}
-{\fontsize{10}{12}\selectfont\sffamily Gravitational-wave Physics\\Department of Physics, The Chinese University of Hong Kong\\Member, LIGO Scientific Collaboration (LSC)\\
-\href{https://hemantaph.com}{Website} | \href{https://github.com/hemantaph}{GitHub} | \href{https://orcid.org/0000-0002-0471-3724}{ORCID} | \href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\par}\vspace{3pt}{\color{accent}\hrule}\vspace{6pt}\endgroup
-{\Large\sffamily\bfseries\color{accent} Research Statement}\par
+\applicationHeader{}
+
 {\small\bfseries Postdoctoral Fellowship in Gravitational Physics and Gravitational-Wave Astronomy, Johns Hopkins University}
 
 \section{Research overview}
@@ -93,5 +84,5 @@ Reliable selection functions are needed both for interpreting observed GW popula
 \section{Collaborative research and LVK commitments}
 I would welcome discussions with Emanuele Berti and Nicolás Yunes on waveform systematics and parametrized tests of GR, with Berti and Marc Kamionkowski on GW lensing, and with researchers in the Simons Collaboration on compact-binary populations and future GW observatories. I would particularly like to contribute to the Strong Signatures and Strong Observations working groups.
 
-As a member of the LIGO Scientific Collaboration, I intend to continue my pledged GRASP activities, including eccentric waveform development and implementation, leadership and support of \texttt{ler} and \texttt{gwsnr}, and ISR-weighted \texttt{ler} work towards GWTC-6 and GWTC-7. This includes updated rates and population priors for lensing analyses such as candidate validation and hypothesis testing, forecasts for four-image systems and sources near caustics, and improvements to estimates of the probability of detection.
+As a member of the LVK Collaboration, I intend to continue my pledged GRASP activities, including eccentric waveform development and implementation, leadership and support of \texttt{ler} and \texttt{gwsnr}, and ISR-weighted \texttt{ler} work towards GWTC-6 and GWTC-7. This includes updated rates and population priors for lensing analyses such as candidate validation and hypothesis testing, forecasts for four-image systems and sources near caustics, and improvements to estimates of the probability of detection.
 \end{document}

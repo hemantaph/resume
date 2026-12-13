@@ -1,23 +1,19 @@
-\documentclass[10pt]{article}
+\documentclass[11pt]{article}
 \usepackage[a4paper,margin=0.75in]{geometry}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
-\usepackage{lmodern,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
-\definecolor{accent}{HTML}{315B8A}
+\usepackage{newtxtext,amsmath,amssymb,microtype,xcolor,enumitem,tabularx,titlesec,fancyhdr,hyperref}
 \hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Phurailatpam Hemantakumar},pdftitle={Curriculum vitae | Phurailatpam Hemantakumar | University College Dublin}}
-\setlength{\parindent}{0pt}\setlength{\parskip}{4pt}\setlength{\headheight}{14pt}\setlength{\emergencystretch}{2em}
-\titleformat{\section}{\large\sffamily\bfseries\color{accent}}{}{0pt}{}
-\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
-\titlespacing*{\section}{0pt}{7pt}{3pt}
-\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+
 \setlist[enumerate]{leftmargin=19pt,itemsep=5pt,topsep=2pt,parsep=0pt}
-\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}\fancyhead[R]{\small Curriculum vitae}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
 \newcommand{\dated}[2]{\par\noindent\begin{tabularx}{\linewidth}{@{}X r@{}}#1&#2\end{tabularx}\par}
+\newcommand{\applicationType}{Curriculum vitae}
+\input{../application_layout}
+\renewcommand{\specialty}{\separator Gravitational-wave Physics}
+\setlength{\parskip}{2pt}
 \begin{document}
-\thispagestyle{plain}
-{\Huge\sffamily\bfseries\color{accent}\href{https://hemantaph.com}{Phurailatpam Hemantakumar}}\\[2pt]
-{\sffamily Gravitational-wave Physics\\Department of Physics, The Chinese University of Hong Kong\\Member, LIGO Scientific Collaboration (LSC)\\
-\href{https://hemantaph.com}{Website} | \href{https://github.com/hemantaph}{GitHub} | \href{https://orcid.org/0000-0002-0471-3724}{ORCID} | \href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}}\par\vspace{2pt}{\color{accent}\hrule}\vspace{3pt}
+\applicationHeader{}
+
 \section*{Research projects and contributions}
 \textbf{Post-Newtonian waveform modelling of eccentric compact binaries.} With Achamveedu Gopakumar, Maria Haney, Tjonnie Li, and Srishti Tiwari, we developed \href{https://doi.org/10.1103/94fx-wnjx}{\texttt{TaylorF2Ecck}} (\href{https://arxiv.org/abs/2508.12697}{Phurailatpam et al., 2026}), building on our earlier work (\href{https://arxiv.org/abs/1905.07956}{Tiwari et al., 2019}). This analytical frequency-domain inspiral approximant describes nonspinning compact binaries with low eccentricity ($e_0<0.1$, defined at 20 Hz). It extends \texttt{TaylorF2} by consistently incorporating leading-order eccentricity contributions from orbital dynamics, periastron advance, and gravitational-wave (GW) emission, with phasing through 3PN order and amplitude at quadrupolar order. I implemented it in C within a \href{https://git.ligo.org/hemantakumar.phurailatpam/lalsuite}{\texttt{LALSuite} fork} and performed Bayesian parameter estimation of GW170817 and GW190425, along with \href{https://github.com/hemantaph/TaylorF2Ecck}{injection studies}.
 
@@ -125,7 +121,6 @@ During my PhD, I served as a teaching assistant for several undergraduate course
 
 \textbf{Jan 2022} Invited talk (online) titled `Nested Sampling: An insight on the Bilby parameter estimation of gravitational waves' at `GWnext 2022', organised by Alejandro Torres-Orjuela and colleagues, on 14 January 2022. \href{https://aletorreso.wixsite.com/atogw/gwnext2022}{[Programme]} \href{https://docs.google.com/presentation/d/15u-ndYKA_ytU1wgQ0B0o9my2aA8hvcVb/edit?usp=sharing&ouid=105312759051297421233&rtpof=true&sd=true}{[link]}
 
-
 \section*{Awards and fellowships}
 \textbf{2020} Awarded a postgraduate studentship at the Department of Physics, The Chinese University of Hong Kong.
 
@@ -135,7 +130,7 @@ During my PhD, I served as a teaching assistant for several undergraduate course
 
 \textbf{2012--2015} Awarded a State Merit Scholarship by Higher Education Manipur for outstanding results in the higher secondary board examination.
 \section*{LVK collaboration and GRASP commitments}
-Member of the LIGO Scientific Collaboration. Pledged GRASP activities include eccentric waveform development and implementation, leadership and support of \texttt{ler}, including ISR work towards GWTC-6 and GWTC-7, and continued development of \texttt{gwsnr}.
+Member of the LVK Collaboration. Pledged GRASP activities include eccentric waveform development and implementation, leadership and support of \texttt{ler}, including ISR work towards GWTC-6 and GWTC-7, and continued development of \texttt{gwsnr}.
 \section*{Referees}
 \textbf{Achamveedu Gopakumar} (waveform collaborator) \quad \href{mailto:gopu@tifr.res.in}{gopu@tifr.res.in}\\Department of Astronomy and Astrophysics, Tata Institute of Fundamental Research, Mumbai
 

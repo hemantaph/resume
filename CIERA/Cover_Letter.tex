@@ -1,0 +1,50 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.72in,vmargin=0.65in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,microtype,amsmath,amssymb,xcolor,hyperref,enumitem,titlesec,fancyhdr}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Phurailatpam Hemantakumar}}
+
+\setlist[itemize]{leftmargin=15pt,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=20pt,itemsep=3pt,topsep=3pt}
+\newcommand{\ler}{\href{https://ler.hemantaph.com/}{\texttt{ler}}}
+\newcommand{\gwsnr}{\href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}}}
+\hypersetup{pdftitle={Cover letter | CIERA Theoretical Astronomy and Astrophysics}}
+\newcommand{\applicationType}{Cover letter}
+\input{../application_layout}
+\linespread{1}
+\setlength{\parskip}{8pt}
+\begin{document}
+\applicationHeader{}
+\thispagestyle{empty}
+\fontsize{10.5}{13.4}\selectfont
+
+Selection Committee\hfill 14 December 2026\\
+Center for Interdisciplinary Exploration and Research in Astrophysics (CIERA)\\
+Northwestern University, Evanston, Illinois, USA
+
+\textbf{Re: Theoretical Astronomy \& Astrophysics Postdoctoral Associate position (AJO \#32507)}
+
+Dear Members of the Selection Committee,
+
+I am applying for the Theoretical Astronomy \& Astrophysics Postdoctoral Associate position at CIERA, with particular interest in working with Prof. Vicky Kalogera. I have completed all PhD requirements in Physics at The Chinese University of Hong Kong under the supervision of Otto Akseli Hannuksela. Formal degree award is expected on 31 March 2027.
+
+Lensed gravitational waves (GWs) can probe distant compact binaries, lens populations, and cosmology; interpreting them requires reliable rates and population priors that include lensing and detector selection. I lead the development and maintenance of \ler, a Monte Carlo framework for simulating detectable strongly lensed and unlensed GW populations and event rates (\href{https://doi.org/10.21105/joss.07420}{Phurailatpam et al., 2026}). These statistics have been used in lensing candidate follow-up, subthreshold searches and Bayesian strong-lensing posterior odds.
+
+With Otto Akseli Hannuksela, I lead the development of \gwsnr\ (\href{https://arxiv.org/abs/2412.09888}{Phurailatpam and Hannuksela, 2024}). Partial-scaling interpolation and parallel noise-weighted inner products accelerate signal-to-noise ratio calculations, making repeated rate estimates practical for large simulated populations.
+
+Residual orbital eccentricity probes compact binary formation channels. With Achamveedu Gopakumar and collaborators, we developed \texttt{TaylorF2Ecck}, incorporating leading-order eccentricity contributions from orbital dynamics, periastron advance and GW emission. I implemented it in a \texttt{LALSuite} fork and analysed GW170817 and GW190425. We found no strong evidence for measurable eccentricity (\href{https://doi.org/10.1103/94fx-wnjx}{Phurailatpam et al., 2026}).
+
+Line-of-sight acceleration and eccentricity produce similar GW phase corrections. With Lalit Pathak and Achamveedu Gopakumar, we jointly inferred both parameters in GW190814 and found a strong correlation but no significant Bayesian evidence for either effect (\href{https://doi.org/10.3847/1538-4357/ae9cae}{Pathak et al., 2026}).
+
+With Chunglee Kim and Jiyun Park at Ewha Womans University, I am modelling the binary black hole (BBH) merger rate density using the cosmic star-formation history, metallicity-dependent formation efficiency and the distribution of delays between progenitor formation and merger. With Prof. Kalogera, I propose to constrain these models using GW catalogues and compare the inferred merger rate densities with binary population synthesis predictions to improve forecasts of detectable strongly lensed GW populations.
+
+With Anupreeta More, we forecast the detectability of GW counterparts to strongly lensed short gamma-ray bursts (GRBs) and of GRB counterparts to strongly lensed binary neutron star GW signals (\href{https://doi.org/10.1098/rsta.2024.0127}{More and Phurailatpam, 2025}).
+
+Detectable lensed GRBs are rare, so similarity alone does not imply a high lensing probability. With Otto Akseli Hannuksela, Albert Kong and other collaborators, we are combining population-informed prior odds from \ler\ simulations with sky localisation, time delays and light-curve evidence in a Bayesian search for lensed short GRBs.
+
+At CIERA, I would explore GRB-guided searches for subthreshold GW counterparts and Bayesian methods for quantifying the evidence for a GW--GRB multimessenger detection. I would also test time-delay cosmography with simulated lens catalogues and investigate how lensing affects the stochastic GW background.
+
+Thank you for considering my application.
+
+Yours sincerely,\\[4pt]Phurailatpam Hemantakumar
+\end{document}
