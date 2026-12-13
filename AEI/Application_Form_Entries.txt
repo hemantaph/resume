@@ -13,7 +13,7 @@ Present/future interest #1
 Collaborative eccentric inspiral waveform development: spin effects, higher-order eccentricity corrections, improved PN phasing, implementation and validation in LALSuite; extending the LOSA–eccentricity study to additional events.
 
 Present/future interest #2
-Multimessenger lensing: calibrate posterior odds for repeated GRB emission episodes, model intrinsic recurrence, extend the search to systems with more than two detected images, and explore joint GW–GRB associations.
+Multimessenger lensing: extend the Bayesian posterior-odds calculation to assess the lensing hypothesis for GRBs with multiple emission episodes within a single trigger, accounting for the possibility of intrinsic recurrent emission; extend the analysis to strongly lensed systems with more than two detectable images; and investigate joint GW–GRB associations, including targeted searches for GW counterparts below standard detection thresholds.
 
 Present/future interest #3
 Star-formation-informed BBH merger histories, metallicity-dependent formation efficiency, formation-to-merger delays, uncertainty propagation in strong-lensing statistics and population-based cosmography; LVK/GRASP software development.
