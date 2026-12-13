@@ -33,6 +33,90 @@ For unpublished work, give the scientific aim and approved high-level approach. 
 - **CV and publications.** Verify dates, degree status, affiliations, contacts, referees and publication details. Distinguish completion of PhD requirements from formal award. Tie skills to projects. Separate individual and small-team papers from collaboration publications.
 - **Correspondence.** Verify the recipient, keep the message specific and brief, and link my name to [my website](https://hemantaph.com).
 
+## University-ranking entries
+
+- In CV education entries, include QS World University Rankings unless I explicitly request a different ranking system.
+- Do not add THE rankings unless I explicitly request them.
+- Use the latest released QS edition and label it explicitly, for example “QS World University Rankings 2027”.
+- Link each ranking line to the university's official QS profile.
+- Verified QS 2027 positions for the education entries:
+  - Chinese University of Hong Kong: 18
+  - Indian Institute of Technology Bombay: 134
+  - University of Delhi: 372
+- Do not mix editions or compare 2027 ranks with 2025/2026 data.
+
+## Mandatory citation and publication style
+
+Follow the approved CV style used in `Princeton/CV_Princeton.pdf` and `LVK_resume_common/main.pdf`. Do not invent a different bibliography or rewrite the publication section with a custom format.
+
+### Inline citations
+
+- In research statements, cover letters and research-project/CV prose, cite a paper using the linked author-year format:
+  - `(\href{verified DOI or arXiv URL}{Phurailatpam et al., 2026})`
+  - `(\href{verified DOI or arXiv URL}{Pathak et al., 2026})`
+  - `(\href{verified DOI or arXiv URL}{More and Phurailatpam, 2025})`
+- Use the DOI as the primary destination for published papers. Use the arXiv URL only for papers without a DOI or where DOI verification is unavailable.
+- Preprints use `(\href{verified DOI or arXiv URL}{Phurailatpam and Hannuksela, 2024, revised 2026})`.
+- Do not show bare journal names, article numbers, arXiv identifiers or DOI strings in prose. Journal names and article identifiers belong in the publication list.
+- If a paper is mentioned in a sentence rather than supporting a parenthetical claim, use the same author-year construction, not a standalone `(link)` or bare `[Publication / DOI]`.
+
+### Publication-list entries
+
+- Match the Princeton CV: `Author(s), Title, Journal or publication, volume(issue), article ID (year). DOI: [DOI]; [arXiv identifier]`.
+- Put the DOI before arXiv in each publication entry. For an arXiv-only preprint, use the DOI if a verified `10.48550/arXiv.*` DOI exists, followed by the arXiv identifier.
+- Link the title or DOI consistently. Do not use a standalone “Publisher link”, “Link”, “Publication / DOI”, “DOI.” label or an appended arXiv-only citation when a DOI is available.
+- Use full journal names outside journals that have an established abbreviation in the approved CV format. Common full names include *Physical Review D*, *Journal of Open Source Software*, *The Astrophysical Journal*, *Monthly Notices of the Royal Astronomical Society*, and *Philosophical Transactions of the Royal Society A*.
+- Give complete issue and article information where available. Do not reduce a paper to `JOSS 11, 7420`, `PRD 114, 063003`, `ApJ 1009, 214`, or another partial journal citation.
+- Use the title and DOI/arXiv links consistently across all application CVs and publication-list documents.
+
+### CV publication section
+
+- Follow the Princeton-style hierarchy:
+  1. `\section*{Publications}`
+  2. Publication-name variants and the separate LVK collaboration-publication-list sentence.
+  3. Subsections such as `Lensing, populations and scientific software`, `Waveform modelling and parameter estimation`, `Preprints and white paper`, and `Conference proceedings and science writing`.
+  4. Numbered `\item` entries with DOI first and arXiv second.
+- Lensing, population and scientific-software publications should come before waveform papers when lensing is the strongest relevant area. Do not restore the incorrect flat, custom publication block.
+- LVK collaboration papers must not be reproduced as a long inline list in an individual CV or application publication list. Use exactly this approval-style statement: **“See the separate LVK collaboration publication list on GitHub.”** Link the PDF or GitHub source.
+
+### Mentoring and research mentoring sections
+
+- Follow the Princeton CV mentoring style: bold name plus date, followed by a short separate paragraph:
+  - `\textbf{Laura E. Uronen} (Aug--Oct 2023). Provided guidance during the first semester of her PhD. Co-authored a paper published in 2025 (\href{DOI or arXiv URL}{link}).`
+- Do not replace this with a bibliography entry, standalone arXiv identifier, DOI/volume details, or `(Uronen et al., 2025)` in the mentoring paragraph.
+- Use separate paragraphs for Jiyun Park, Jihwan Park, Lisa, Brian, Laura and Leo. Use a separate `\begin{itemize}` only if that is the approved layout, not an itemize/list mix.
+
+## Links for names and projects
+
+- If a person has an official institutional profile, personal website or verified academic profile (for example INSPIRE-HEP), link that person's name consistently in every application document.
+- Prefer a verified personal or official university/institution profile over INSPIRE-HEP. Do not leave a name linked to INSPIRE when a direct person page is available.
+- The preference order is: personal homepage; exact university/institution profile; verified academic profile such as INSPIRE-HEP.
+- Never link a person to a directory, roster, search page or login page unless that exact person has a dedicated profile. In particular, Jiyun Park and Jihwan Park must remain plain text unless a dedicated official profile URL is provided and verified.
+- Do not link surname-only occurrences inside paper bibliographies or citation title text. Link a person only once in a name mention and avoid nested `\href` commands.
+- Verified existing examples:
+  - Otto Akseli Hannuksela: `https://www.oahannuksela.com/` (personal website; prefer this over institutional or INSPIRE links)
+  - Albert Kong: `https://iphd.site.nthu.edu.tw/p/406-1222-87294,r5205.php?Lang=en`
+  - Anupreeta More: `https://db.ipmu.jp/member/personal/2772en.html`
+  - Achamveedu Gopakumar: `https://inspirehep.net/authors/1007960` (INSPIRE until a dedicated profile is confirmed)
+- Project names and software should link to the official project or repository. The GRB project link is `https://github.com/hemantaph/lensed-GRB-GW-identification/blob/main/paper/main.pdf`. Write it as `(\href{...}{project link})`-style prose or link the project title consistently; never use the repository root or an old branch when the requested paper URL is available.
+- Official project sites: `ler` uses `https://ler.hemantaph.com/`, `gwsnr` uses `https://gwsnr.hemantaph.com/`, and the project repository uses the exact paper URL above.
+
+## DOI and arXiv verification
+
+- Never guess or copy DOI prefixes. Verify every DOI and journal article identifier before insertion.
+- Verify the resolved destination with `curl -I`, `HEAD` or another equivalent check. If a publisher blocks automated verification, confirm the DOI against the publication metadata or DOI record; do not replace it with an arXiv URL.
+- Known verified corrections:
+  - `ler`: `10.21105/joss.07420`
+  - eccentric waveform: `10.1103/94fx-wnjx`
+  - GW190814 LOSA: `10.3847/1538-4357/ae9cae`
+  - strong-lensing posterior odds: `10.3847/1538-4357/ae5816`
+  - multimessenger forecast: `10.1098/rsta.2024.0127`
+  - Uronen study: `10.1098/rsta.2024.0152`
+  - Ng subthreshold-lensing study: `10.1093/mnras/staf874`
+  - Buscicchio stochastic-background paper: `10.1103/PhysRevLett.125.141102`, arXiv `2006.04516`
+  - `gwsnr` preprint DOI: `10.48550/arXiv.2412.09888`
+- For Buscicchio, use the same author-year prose style: `(\href{https://doi.org/10.1103/PhysRevLett.125.141102}{Buscicchio et al., 2020})`; do not write possessive “Buscicchio et al.’s” or journal abbreviations in inline prose.
+
 ## Check the final files
 
 - Follow the advertisement’s formatting rules. Otherwise use the [shared layout](application_layout.tex). Keep headers consistent, use readable body text around 11 pt and allow visible paragraph gaps. Right-align the letter date on the first recipient line. Cut repetition before reducing spacing.
