@@ -1,0 +1,258 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=0.78in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,microtype,amsmath,amssymb,xcolor,hyperref,enumitem,titlesec,fancyhdr}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Phurailatpam Hemantakumar}}
+
+\setlist[itemize]{leftmargin=15pt,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=20pt,itemsep=3pt,topsep=3pt}
+\newcommand{\ler}{\href{https://ler.hemantaph.com/}{\texttt{ler}}}
+\newcommand{\gwsnr}{\href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}}}
+\hypersetup{pdftitle={Curriculum vitae | Phurailatpam Hemantakumar}}
+\newcommand{\pub}[3]{\item #1. \textit{#2}. #3}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\applicationType}{Curriculum vitae}
+\usepackage{xcolor,titlesec,fancyhdr}
+\definecolor{accent}{HTML}{28577C}
+\definecolor{links}{HTML}{28577C}
+\hypersetup{colorlinks=true,urlcolor=links,linkcolor=links,citecolor=links}
+\setlength{\parindent}{0pt}
+\linespread{0.96}
+\setlength{\parskip}{3pt}
+\setlength{\headheight}{14pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\titleformat{\section}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{6pt}{2pt}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+
+\newcommand{\location}{}
+\newcommand{\specialty}{}
+\newcommand{\applicant}{Phurailatpam Hemantakumar}
+\newcommand{\profile}{\href{https://hemantaph.com}{\applicant}}
+\newcommand{\separator}{\enspace\textcolor{accent}{\textbar}\enspace}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\profile}
+\fancyhead[R]{\sffamily\small\applicationType}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% The optional field holds contact details specific to the application.
+\newcommand{\applicationHeader}[2][]{%
+  \thispagestyle{plain}
+  \begingroup
+  \linespread{1}\setlength{\parskip}{0pt}
+  \sffamily\raggedright
+  {\fontsize{19}{22}\selectfont\bfseries\profile}\hfill
+  {\fontsize{11}{13}\selectfont\bfseries\color{accent}\applicationType}\par
+  \vspace{3pt}
+  \fontsize{10}{12}\selectfont
+  Department of Physics, The Chinese University of Hong Kong\location\par
+  Member, LIGO--Virgo--KAGRA (LVK) Collaboration\specialty\par
+  \href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\separator
+  \href{https://hemantaph.com}{hemantaph.com}\separator
+  \href{https://github.com/hemantaph}{GitHub}\separator
+  \href{https://orcid.org/0000-0002-0471-3724}{ORCID}#1\par
+  \vspace{4pt}{\color{accent}\hrule height 0.6pt}\vspace{5pt}
+  \if\relax\detokenize{#2}\relax\else
+    {\bfseries #2\par}\vspace{3pt}
+  \fi
+  \endgroup
+}
+\renewcommand{\applicant}{Phurailatpam Hemantakumar (Hemanta)}
+\setlength{\parskip}{2pt}
+\begin{document}
+\applicationHeader[\separator +852 9867 8178]{}
+
+\section{Research interests}
+Scientific software development for astrophysics; compact-binary populations and merger rates; gravitational-wave detectability and selection effects; strong gravitational-wave lensing; post-Newtonian eccentric waveform modelling; Bayesian gravitational-wave data analysis.
+\section{Education}
+\textbf{The Chinese University of Hong Kong (CUHK)} \hfill Aug 2020 -- Nov 2026\\
+PhD in Physics. All research, examination and programme requirements completed; formal degree award expected 31 March 2027.\\
+Thesis: \href{https://drive.google.com/file/d/1a42FGEO63S-GkCoQ15Y05ywtpIvfqjB8/view?usp=sharing}{\textit{Statistical and Data Analysis of Eccentric and Lensed Gravitational Waves}}.\\
+Supervisor: \href{https://www.oahannuksela.com/}{Otto Akseli Hannuksela}.\\
+\href{https://www.topuniversities.com/universities/chinese-university-hong-kong-cuhk}{QS World University Rankings 2027: 18}.
+
+\textbf{Indian Institute of Technology Bombay}, Mumbai, India \hfill Jul 2016 -- May 2018\\
+M.Sc. in Physics.\\
+\href{https://www.topuniversities.com/universities/indian-institute-technology-bombay-iitb}{QS World University Rankings 2027: 134}.
+
+\textbf{Hindu College, University of Delhi}, Delhi, India \hfill Jul 2012 -- May 2015\\
+B.Sc. (Hons.) in Physics.\\
+\href{https://www.topuniversities.com/universities/university-delhi}{QS World University Rankings 2027: joint 322nd globally}.
+\section{Scientific software contributions}
+\textbf{\ler: strong GW lensing statistics and population simulations.} Lead developer and maintainer with \href{https://www.oahannuksela.com/}{Otto Akseli Hannuksela}, \href{https://www.gw.iucaa.in/anupreeta-more/}{Anupreeta More}, \href{https://www.uib.eu/personal/ABjMxOTIyNA}{David Keitel}, \href{https://www.uu.nl/staff/CFFvandenBroeck1}{Chris Van Den Broeck} and collaborators (\href{https://doi.org/10.21105/joss.07420}{Phurailatpam et al., 2026}). Developed source and lens population sampling, numerical EPL+shear cross-sections, optical depths, image-property and rate calculations, detector selection and uncertainty propagation. Identified double application of the strong-lensing condition in earlier simulation procedures and implemented consistent cross-section-based selection.
+
+\textbf{Research impact:} At least 13 papers use or cite \texttt{ler} (14 December 2026), including five direct applications and two methodological references. Applications include GW230529 rate estimates (\href{https://doi.org/10.1093/mnras/staf049}{Janquart et al., 2025}), subthreshold searches (\href{https://doi.org/10.1093/mnras/staf874}{Ng et al., 2025}) and repeated-signal localisation (\href{https://arxiv.org/abs/2604.16561}{Li and Hannuksela, 2026}); the methodology is cited in the \href{https://doi.org/10.3847/1538-4357/ae9744}{LVK GWTC-4.0 lensing study}.
+
+\textbf{Links:} \href{https://github.com/hemantaph/ler}{Source code}; \href{https://ler.hemantaph.com/}{documentation}; \href{https://github.com/hemantaph/ler/tree/main/tests}{test suite}; \href{https://github.com/hemantaph/ler/blob/main/.github/workflows/tests.yml}{automated tests}; \href{https://github.com/hemantaph/ler/blob/main/CONTRIBUTING.md}{contribution guidelines}.
+
+\vspace{5pt}
+\textbf{\gwsnr: signal-to-noise ratio and detection probability.} Lead developer and maintainer with \href{https://www.oahannuksela.com/}{Otto Akseli Hannuksela} (\href{https://doi.org/10.48550/arXiv.2412.09888}{Phurailatpam and Hannuksela, 2024, revised 2026}). Designed for population simulations and hierarchical Bayesian inference with selection effects. Developed partial-scaling multidimensional cubic-Hermite interpolation on nonuniform grids, parallel inner-product calculations, neural-network SNR estimation and direct recalculation near detection thresholds. Numba, JAX and Apple MLX backends.
+
+\textbf{Links:} \href{https://github.com/hemantaph/gwsnr}{Source code}; \href{https://gwsnr.hemantaph.com/}{documentation}; \href{https://github.com/hemantaph/gwsnr/tree/main/tests}{test suite}; \href{https://github.com/hemantaph/gwsnr/blob/main/.github/workflows/test.yml}{automated tests}; \href{https://github.com/hemantaph/gwsnr/blob/main/CONTRIBUTING.md}{contribution guidelines}.
+
+Further details on design decisions, validation and benchmarks are given in the accompanying software and research statement.
+
+\vspace{5pt}
+\textbf{TaylorF2Ecck: extension of an existing scientific codebase.} Residual orbital eccentricity probes compact binary formation channels. With \href{https://iitpkd.ac.in/people/agop}{Achamveedu Gopakumar}, \href{https://research.vu.nl/en/persons/maria-haney/}{Maria Haney}, \href{https://www.kuleuven.be/wieiswie/en/person/00137934}{Tjonnie Li} and Srishti Tiwari, developed \texttt{TaylorF2Ecck}, a frequency-domain inspiral approximant for nonspinning compact binaries with low eccentricity ($e_0<0.1$ at 20 Hz), with leading-order eccentricity contributions through 3PN phase and quadrupolar amplitude. Implemented the waveform in C in a fork of \texttt{LALSuite}; performed Bayesian analyses of GW170817 and GW190425 and injection studies. Found no evidence for measurable eccentricity or detectable effects of periastron advance and additional harmonics in these events; investigated regimes of distinguishability and bias in mass-ratio inference from insufficient PN phasing accuracy (\href{https://doi.org/10.1103/94fx-wnjx}{Phurailatpam et al., 2026}).
+\section{Other research projects and contributions}
+\textbf{BBH merger histories.} Detectable strongly lensed GWs preferentially originate from higher redshifts than detectable unlensed GWs. With \href{https://pure.ewha.ac.kr/en/persons/chunglee-kim/}{Chunglee Kim} and Jiyun Park, I am modelling the BBH merger rate density using the cosmic star-formation history, metallicity-dependent formation efficiency and the distribution of delays between progenitor formation and merger to predict the rates and population properties of detectable strongly lensed GWs.
+
+\textbf{Binary population synthesis.} I reproduced results from \href{https://arxiv.org/abs/2405.01623}{Boesky et al. (2024)} using \href{https://compas.science/}{COMPAS} (\href{https://docs.google.com/presentation/d/1WBn-nu949xdn9oGZe1GgIlbHsQ_ZBelahJA6aSFyVq0/edit}{journal club presentation}) with the aim of using the predicted BBH merger rate density for strong-lensing forecasts with \ler. I did not adopt this distribution for the lensing forecasts because it differed substantially from the merger rate density inferred from LVK GWTC population analyses.
+
+\vspace{5pt}
+\textbf{Multimessenger lensing.} With \href{https://www.gw.iucaa.in/anupreeta-more/}{Anupreeta More}, we used \ler\ and \gwsnr\ to develop detectability forecasts for GW counterparts to strongly lensed short GRBs and GRB counterparts to strongly lensed BNS GW signals (\href{https://doi.org/10.1098/rsta.2024.0127}{More and Phurailatpam, 2025}). Lensed short GRBs could guide searches for GW counterparts below standard detection thresholds.
+
+\vspace{5pt}
+\textbf{Short GRB lensing search.} With \href{https://www.oahannuksela.com/}{Otto Akseli Hannuksela}, \href{https://astr.site.nthu.edu.tw/p/406-1336-35225,r2556.php?Lang=en}{Albert Kong} and other collaborators, we are investigating possible strong lensing of short GRBs in \href{https://github.com/hemantaph/lensed-GRB-GW-identification/blob/main/paper/main.pdf}{this Bayesian search} to identify candidates for targeted GW follow-up.
+
+\vspace{5pt}
+\textbf{Line-of-sight acceleration (LOSA).} LOSA and residual eccentricity produce leading-order GW phase corrections with similar frequency dependence. With Lalit Pathak and \href{https://iitpkd.ac.in/people/agop}{Achamveedu Gopakumar}, we investigated the degeneracy between eccentricity and LOSA in GW190814 (\href{https://doi.org/10.3847/1538-4357/ae9cae}{Pathak et al., 2026}). Contributions: waveform implementation, match tests, parameter estimation and interpretation. Using \texttt{IMRPhenomXPHM} with leading-order LOSA and eccentricity corrections, found a strong correlation between the parameters but no significant Bayesian evidence for either effect relative to the baseline waveform.
+\section{Planned research and LVK commitments}
+Constrain BBH merger histories using GW catalogues and binary population synthesis; propagate population uncertainties into lensing rates and posterior odds. Continue ISR-weighted \texttt{ler} work towards GWTC-6 and GWTC-7, including four-image and near-caustic forecasts, and extend lens populations to clusters and source populations to field binaries and Population III BBHs. Calibrate \texttt{gwsnr} against GWTC injections, extend waveform support and optimise performance. Continue strong-lensing cosmography, short GRB lensing, collaborative eccentric waveform development and official \texttt{LALSuite} integration, and LOSA studies.
+\section{Technical skills}
+\textbf{Scientific programming and software development:} Python, C, C++, Mathematica; parallelisation and optimisation with Numba, JAX and Apple MLX; Git, pytest, GitHub Actions, Sphinx documentation, Python packaging and \LaTeX. Readable code, detailed docstrings, public documentation, memory optimisation and robust error handling. Development, validation, maintenance and documentation of \texttt{ler} and \texttt{gwsnr}; waveform implementation in a \texttt{LALSuite} fork; GW Bayesian parameter estimation with \texttt{bilby}.
+
+\textbf{Statistical and numerical methods:} Monte Carlo simulation, importance and rejection sampling, numerical integration, interpolation, Bayesian parameter estimation and model comparison, nested sampling; artificial neural networks for GW detectability estimates.
+
+\textbf{Additional tools:} Fortran, CERN ROOT, HEALPix; macOS, Linux and Windows.
+\section{Research internship}
+\textbf{Karlsruhe Institute of Technology (KIT), Germany} \hfill May -- Jul 2017\\
+Studying anisotropy in cosmic rays using the Alpha Magnetic Spectrometer (AMS-02), with Kai Fabian Bindel (supervised by Wim de Boer). Analysed helium and carbon events from the first five years of AMS-02 data in C++, including differential rates across energy ranges and spatial distributions using HEALPix.
+\clearpage
+\section*{Publications}
+Published as H. Phurailatpam, Hemantakumar Phurailatpam, Hemanta Phurailatpam, Phurailatpam Hemanta, or Phurailatpam Hemantakumar. Asterisks (*) identify three representative publications documenting my software contributions (\texttt{ler}, \texttt{gwsnr} and \texttt{TaylorF2Ecck}). See the \href{https://github.com/hemantaph/resume/blob/main/LVK_resume_common/LVK_Collaboration_Publications.pdf}{separate LVK collaboration publication list on GitHub}.
+\subsection*{Lensing, populations and scientific software}
+\begin{enumerate}[start=1]
+\begin{samepage}
+\item * \textbf{H. Phurailatpam} et al., ler: LVK (LIGO-Virgo-KAGRA collaboration) event (compact-binary mergers) rate calculator and simulator, Journal of Open Source Software 11(124), 7420 (2026). DOI: \href{https://doi.org/10.21105/joss.07420}{10.21105/joss.07420}; \href{https://arxiv.org/abs/2407.07526}{arXiv:2407.07526}.
+\\\emph{Contribution: Lead developer, project leader, maintainer, and manuscript author.}
+\end{samepage}
+\begin{samepage}
+\item O. A. Hannuksela et al., Strong Gravitational-wave Lensing Posterior Odds, The Astrophysical Journal 1002(1), 42 (2026). DOI: \href{https://doi.org/10.3847/1538-4357/ae5816}{10.3847/1538-4357/ae5816}; \href{https://arxiv.org/abs/2510.15463}{arXiv:2510.15463}.
+\\\emph{Contribution: Provided lensing-population statistics for the rate and time-delay terms in posterior odds.}
+\end{samepage}
+\begin{samepage}
+\item L. C. Y. Ng et al., Uncovering faint lensed gravitational-wave signals and reprioritizing their follow-up analysis using galaxy lensing forecasts with detected counterparts, Monthly Notices of the Royal Astronomical Society 540(4), 2937--2951 (2025). DOI: \href{https://doi.org/10.1093/mnras/staf874}{10.1093/mnras/staf874}; \href{https://arxiv.org/abs/2403.16532}{arXiv:2403.16532}.
+\\\emph{Contribution: Contributed lensing forecasts and mentored Leo C. Y. Ng during the project.}
+\end{samepage}
+\begin{samepage}
+\item A. More and \textbf{H. Phurailatpam}, Gravitational lensing: towards combining the multi-messengers, Philosophical Transactions of the Royal Society A 383(2295), 20240127 (2025). DOI: \href{https://doi.org/10.1098/rsta.2024.0127}{10.1098/rsta.2024.0127}; \href{https://arxiv.org/abs/2502.02536}{arXiv:2502.02536}.
+\\\emph{Contribution: Contributed to detectability forecasts for strongly lensed GW and GRB counterparts using ler and gwsnr.}
+\end{samepage}
+\begin{samepage}
+\item G. P. Smith et al., Multi-messenger gravitational lensing, Philosophical Transactions of the Royal Society A 383(2295), 20240134 (2025). DOI: \href{https://doi.org/10.1098/rsta.2024.0134}{10.1098/rsta.2024.0134}; \href{https://arxiv.org/abs/2503.19973}{arXiv:2503.19973}.
+\end{samepage}
+\begin{samepage}
+\item L. E. Uronen et al., Finding black holes: an unconventional multi-messenger, Philosophical Transactions of the Royal Society A 383(2294), 20240152 (2025). DOI: \href{https://doi.org/10.1098/rsta.2024.0152}{10.1098/rsta.2024.0152}; \href{https://arxiv.org/abs/2406.14257}{arXiv:2406.14257}.
+\\\emph{Contribution: Guided Laura E. Uronen during the early stages of her PhD and coauthored the study.}
+\end{samepage}
+\begin{samepage}
+\item J. Janquart et al., What is the nature of GW230529? An exploration of the gravitational lensing hypothesis, Monthly Notices of the Royal Astronomical Society 537(2), 1001--1014 (2025). DOI: \href{https://doi.org/10.1093/mnras/staf049}{10.1093/mnras/staf049}; \href{https://arxiv.org/abs/2409.07298}{arXiv:2409.07298}.
+\\\emph{Contribution: Provided lensing statistics for the binary-neutron-star interpretation of GW230529.}
+\end{samepage}
+\begin{samepage}
+\item I. Gupta et al., Characterizing gravitational wave detector networks: from A$^\sharp$ to cosmic explorer, Classical and Quantum Gravity 41(24), 245001 (2024). DOI: \href{https://doi.org/10.1088/1361-6382/ad7b99}{10.1088/1361-6382/ad7b99}; \href{https://arxiv.org/abs/2307.10421}{arXiv:2307.10421}.
+\\\emph{Contribution: Provided lensing statistics and forecasts for future detectors.}
+\end{samepage}
+\begin{samepage}
+\item J. Janquart et al., Follow-up analyses to the O3 LIGO--Virgo--KAGRA lensing searches, Monthly Notices of the Royal Astronomical Society 526(3), 3832--3860 (2023). DOI: \href{https://doi.org/10.1093/mnras/stad2909}{10.1093/mnras/stad2909}; \href{https://arxiv.org/abs/2306.03827}{arXiv:2306.03827}.
+\\\emph{Contribution: Provided lensing-population statistics, magnification ratios, and time delays.}
+\end{samepage}
+\end{enumerate}
+\subsection*{Waveform modelling and parameter estimation}
+\begin{enumerate}[start=10]
+\begin{samepage}
+\item * \textbf{H. Phurailatpam} et al., Constraining initial orbital eccentricity of inspiral-dominated gravitational-wave events with an analytic approximant, Physical Review D 114(6), 063003 (2026). DOI: \href{https://doi.org/10.1103/94fx-wnjx}{10.1103/94fx-wnjx}; \href{https://arxiv.org/abs/2508.12697}{arXiv:2508.12697}.
+\\\emph{Contribution: Lead author; implemented the waveform, performed Bayesian parameter estimation and injection studies, and contributed to interpretation of results.}
+\end{samepage}
+\begin{samepage}
+\item L. Pathak, \textbf{H. Phurailatpam}, and A. Gopakumar, On the Presence of a Tertiary Compact Object in GW190814, The Astrophysical Journal 1009, 214 (2026). DOI: \href{https://doi.org/10.3847/1538-4357/ae9cae}{10.3847/1538-4357/ae9cae}; \href{https://arxiv.org/abs/2605.21955}{arXiv:2605.21955}.
+\\\emph{Contribution: Waveform implementation, match tests, parameter estimation, and interpretation, including comparison with related work.}
+\end{samepage}
+\newpage
+\begin{samepage}
+\item S. Tiwari et al., Ready-to-use Fourier domain templates for compact binaries inspiraling along moderately eccentric orbits, Physical Review D 99(12), 124008 (2019). DOI: \href{https://doi.org/10.1103/PhysRevD.99.124008}{10.1103/PhysRevD.99.124008}; \href{https://arxiv.org/abs/1905.07956}{arXiv:1905.07956}.
+\\\emph{Contribution: Performed parallel waveform calculations and cross-checks in Mathematica notebooks; contributed to manuscript writing, particularly the equations.}
+\end{samepage}
+\end{enumerate}
+\subsection*{Preprints and white paper}
+\begin{enumerate}[start=13]
+\begin{samepage}
+\item * \textbf{H. Phurailatpam} and O. A. Hannuksela, gwsnr: A Python package for efficient signal-to-noise ratio calculations of gravitational waves, arXiv preprint (2024, revised 2026). DOI: \href{https://doi.org/10.48550/arXiv.2412.09888}{10.48550/arXiv.2412.09888}; \href{https://arxiv.org/abs/2412.09888}{arXiv:2412.09888}.
+\\\emph{Contribution: Lead developer, project leader, maintainer, and manuscript author.}
+\end{samepage}
+\begin{samepage}
+\item L. Uronen, T. Li, J. Janquart, \textbf{H. Phurailatpam}, J. Poon, T. Collett, L. Koopmans, and O. Hannuksela, Joint Bayesian Source and Lens Reconstruction for Multi-messenger Binary Black Holes, arXiv preprint (2026). \href{https://arxiv.org/abs/2603.09794}{arXiv:2603.09794}. Submitted to the MaxEnt 2025 proceedings.
+\end{samepage}
+\begin{samepage}
+\item M. Evans et al., Cosmic Explorer: A Submission to the NSF MPSAC ngGW Subcommittee, White paper (2023). DOI: \href{https://doi.org/10.48550/arXiv.2306.13745}{10.48550/arXiv.2306.13745}; \href{https://arxiv.org/abs/2306.13745}{arXiv:2306.13745}.
+\\\emph{Contribution: Provided lensing statistics and forecasts.}
+\end{samepage}
+\end{enumerate}
+\subsection*{Earlier writing}
+\begin{enumerate}[start=16]
+\begin{samepage}
+\item Bhuvnesh and \textbf{H. Phurailatpam}, \href{https://www.ijert.org/measurement-of-time-period-of-a-simple-pendulum-using-an-electronic-circuit}{Measurement of Time Period of A Simple Pendulum using an Electronic Circuit}, International Journal of Engineering Research and Technology 3(23), 2015 proceedings (published online 2018).
+\\\emph{Contribution: Developed the laser circuit and contributed to manuscript writing.}
+\end{samepage}
+\begin{samepage}
+\item \textbf{H. Phurailatpam}, \href{https://jcbose.ac.in/publication}{In the Realm of Bose: The Diary of a Teenager's Brief Sojourn at Bose Institute}, Bose Institute, Kolkata, India (2012). ISBN 978-93-83170-03-6.
+\\\emph{Contribution: Sole author; editorial credit to Gautam Basu.}
+\end{samepage}
+\end{enumerate}
+\section{Teaching and research mentoring}
+\textbf{Teaching assistant, CUHK:} General Physics for Engineers (2020); Astronomy (2020--2022); Engineering Physics: Mechanics and Thermodynamics (2021).
+
+\textbf{Jiyun Park} (Oct 2026--present). Mentoring a PhD student from Ewha Womans University, Korea, on BBH merger-rate densities informed by cosmic star formation and GW lensing rates.
+
+\textbf{Jihwan Park} (Jan--May 2026). Mentored and supervised an M.Sc. student from Ewha Womans University, Korea, on data-driven predictions of gravitational-wave lensing rates.
+
+\textbf{Lisa (Yiwei Li)} (May--Jun 2024). Supervised during CUHK's Summer Undergraduate Research Internship Programme (SURIP). Lisa contributed to reevaluating statistics and updating the documentation for \href{https://ler.hemantaph.com/}{\texttt{ler}}, and assisted in research on strong lensing of GWs by galaxy clusters.
+
+\textbf{\href{https://gw.phy.cuhk.edu.hk/people/brian-cheng}{Brian Hiu Yeung Cheng}} (Apr--Jun 2024). Mentored through CUHK's SURE programme.
+
+\textbf{\href{https://gw.phy.cuhk.edu.hk/people/laura-uronen/}{Laura E. Uronen}} (Aug--Oct 2023). Provided guidance during the first semester of her PhD. Co-authored a paper published in 2025 (\href{https://doi.org/10.1098/rsta.2024.0152}{link}). 
+
+\begin{samepage}
+\textbf{\href{https://gw.phy.cuhk.edu.hk/people/leo-ng/}{Leo C. Y. Ng}} (Feb--Jun 2023). Mentored during CUHK's Summer Undergraduate Research Exchange (SURE) Programme. Collaborated on a paper on lensing forecasts for gravitational waves, published in 2025 (\href{https://doi.org/10.1093/mnras/staf874}{Ng et al., 2025}). Leo subsequently secured a PhD position at Pennsylvania State University.
+\end{samepage}
+\section{Awards and fellowships}
+\begin{itemize}
+\item Invited-talk honorarium, GWnext 2022 (Jan 2022).
+\item Postgraduate studentship, CUHK Department of Physics (2020).
+\item Karlsruhe House of Young Scientists internship grant and IEKP/KIT internship certificate (2017).
+\item DST INSPIRE Fellowship, Government of India (2012--2016).
+\item State Merit Scholarship, Higher Education Manipur (2012--2015).
+\end{itemize}
+\clearpage
+\section{Selected presentations and scientific outreach}
+\begin{itemize}
+\item Resource person, Introductory Workshop on Gravitational Wave Data Analysis, ICARD, Manipur University (Oct 2026).
+\item Seminar, ``Constraining Gravitational-Wave Events'', RIST Popular Talk 76, Manipur University (Oct 2026).
+\item Seminar, ``Detectable Strongly Lensed Gravitational Waves: Populations, Rates, and Selection Effects'', IUCAA, Pune (Sep 2026).
+\item Poster on TaylorF2Ecck, LVK Collaboration Meeting, Pune (Sep 2026).
+\item Presentation, ``Python Foundations for Scientific Problem Solving'', CUHK SURIP Summer School (Jun 2026).
+\item Short talk on \texttt{ler}, East-Asia Gravitational-Wave Science Workshop, Nagoya (Dec 2025).
+\item Resource person, GW Data Analysis Workshop, Manipur University; three GW seminars at Dhanamanjuri University (Nov 2025).
+\item Poster on \texttt{ler}, The Future of Gravitational-Wave Astronomy, Bengaluru (Oct 2025).
+\item Poster on TaylorF2Ecck, APCTP Workshop on Gravitational Waves, Taipei (Apr 2025).
+\item Posters on \texttt{ler}, Rubin strong lensing workshop, Oxford, and Multi-messenger gravitational lensing scientific meeting, Manchester (Mar 2024).
+\item Talks on GW lensing forecasts, Cosmic Frontiers, CUHK (Nov 2023), and YGA2023, CityU (Aug 2023); poster, LVK Meeting, Toyama (Sep 2023).
+\item Invited talk on eccentricity and subdominant harmonics in GW parameter estimation, 6th Workshop on Gravitational Waves, Seoul National University (Nov 2022).
+\item Invited talk on nested sampling and Bilby parameter estimation, GWnext 2022 (Jan 2022).
+\end{itemize}
+
+\section{Referees}
+\setlength{\parskip}{5pt}
+\textbf{\href{https://www.oahannuksela.com/}{Otto Akseli Hannuksela}} (PhD supervisor; software collaborator)\\
+ \href{mailto:oahannuksela@cuhk.edu.hk}{oahannuksela@cuhk.edu.hk}\quad\mbox{Office: +852 3943 6124}\\Department of Physics, The Chinese University of Hong Kong, Hong Kong
+
+\textbf{\href{https://www.kuleuven.be/wieiswie/en/person/00137934}{Tjonnie Li}} (research collaborator) \quad \href{mailto:tjonnie.li@kuleuven.be}{tjonnie.li@kuleuven.be}\quad\mbox{Office: +32 16 37 42 78}\\KU Leuven, Belgium
+
+\textbf{\href{https://pure.ewha.ac.kr/en/persons/chunglee-kim/}{Chunglee Kim}} (research collaborator) \quad \href{mailto:chunglee.kim@ewha.ac.kr}{chunglee.kim@ewha.ac.kr}\quad\mbox{Office: +82 2 3277 6950}\\Department of Physics, Ewha Womans University
+\end{document}

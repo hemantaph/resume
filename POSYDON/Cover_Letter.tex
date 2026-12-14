@@ -1,0 +1,86 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,hmargin=0.78in,vmargin=0.72in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,microtype,amsmath,amssymb,xcolor,hyperref,enumitem,titlesec,fancyhdr}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Phurailatpam Hemantakumar}}
+
+\setlist[itemize]{leftmargin=15pt,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=20pt,itemsep=3pt,topsep=3pt}
+\newcommand{\ler}{\href{https://ler.hemantaph.com/}{\texttt{ler}}}
+\newcommand{\gwsnr}{\href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}}}
+\hypersetup{pdftitle={Cover letter | POSYDON Software Research Fellow}}
+\newcommand{\applicationType}{Cover letter}
+% Shared application_layout.tex from the repository, inlined for standalone compilation.
+\definecolor{accent}{HTML}{28577C}
+\definecolor{links}{HTML}{28577C}
+\hypersetup{colorlinks=true,urlcolor=links,linkcolor=links,citecolor=links}
+\setlength{\parindent}{0pt}
+\linespread{0.96}
+\setlength{\parskip}{3pt}
+\setlength{\headheight}{14pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\titleformat{\section}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{6pt}{2pt}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+\newcommand{\location}{}
+\newcommand{\specialty}{}
+\newcommand{\applicant}{Phurailatpam Hemantakumar}
+\newcommand{\profile}{\href{https://hemantaph.com}{\applicant}}
+\newcommand{\separator}{\enspace\textcolor{accent}{\textbar}\enspace}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\profile}
+\fancyhead[R]{\sffamily\small\applicationType}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\newcommand{\applicationHeader}[2][]{%
+  \thispagestyle{plain}
+  \begingroup
+  \linespread{1}\setlength{\parskip}{0pt}
+  \sffamily\raggedright
+  {\fontsize{19}{22}\selectfont\bfseries\profile}\hfill
+  {\fontsize{11}{13}\selectfont\bfseries\color{accent}\applicationType}\par
+  \vspace{3pt}
+  \fontsize{10}{12}\selectfont
+  Department of Physics, The Chinese University of Hong Kong\location\par
+  Member, LIGO--Virgo--KAGRA (LVK) Collaboration\specialty\par
+  \href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\separator
+  \href{https://hemantaph.com}{hemantaph.com}\separator
+  \href{https://github.com/hemantaph}{GitHub}\separator
+  \href{https://orcid.org/0000-0002-0471-3724}{ORCID}#1\par
+  \vspace{4pt}{\color{accent}\hrule height 0.6pt}\vspace{5pt}
+  \if\relax\detokenize{#2}\relax\else
+    {\bfseries #2\par}\vspace{3pt}
+  \fi
+  \endgroup
+}
+\linespread{1}
+\setlength{\parskip}{8pt}
+\begin{document}
+\applicationHeader{}
+\thispagestyle{empty}
+\fontsize{11}{13.5}\selectfont
+Selection Committee\hfill 14 December 2026\\
+Department of Astronomy\\
+University of Geneva, Switzerland
+
+\textbf{Re: Software Research Fellow in Gravitational-Wave and Stellar Astrophysics}
+
+Dear Prof. Fragos and Members of the Selection Committee,
+
+I am applying for the Software Research Fellow position in binary population synthesis within SWISS-ET. I have completed all PhD requirements in Physics at The Chinese University of Hong Kong under the supervision of \href{https://www.oahannuksela.com/}{Otto Akseli Hannuksela}. Formal degree award is expected on 31 March 2027. I am available to start at any time from now, subject to the appointment requirements and administrative arrangements.
+
+My research focuses on strong gravitational-wave (GW) lensing statistics, compact-binary populations, eccentric waveform modelling and Bayesian data analysis, alongside scientific software development. I lead the development and maintenance of two open-source Python packages, \ler\ (\href{https://doi.org/10.21105/joss.07420}{Phurailatpam et al., 2026}) and \gwsnr\ (\href{https://doi.org/10.48550/arXiv.2412.09888}{Phurailatpam and Hannuksela, 2024, revised 2026}). My contributions extend from developing the physical and numerical methods to implementing the software, testing, documenting and maintaining it, and supporting researchers who use it. \texttt{ler} simulates detectable strongly lensed and unlensed compact-binary populations and event rates. As of 14 December 2026, at least 13 research papers use or cite \texttt{ler}, including the \href{https://doi.org/10.3847/1538-4357/ae9744}{LVK GWTC-4.0 lensing study}; its statistics support candidate follow-up, subthreshold searches and Bayesian lensing posterior odds. \texttt{gwsnr} provides efficient signal-to-noise ratio and detection-probability calculations for population simulations and hierarchical Bayesian population inference. Both repositories include public documentation and automated unit and integration tests using GitHub Actions. I specialise in parallel computing using Numba, JAX and Apple MLX, with attention to execution time, memory use, readable code, docstrings and robust error handling.
+
+In addition to developing my own packages, I have experience working within an established scientific codebase. With \href{https://iitpkd.ac.in/people/agop}{Achamveedu Gopakumar} and collaborators, we developed \texttt{TaylorF2Ecck}, an analytical eccentric inspiral waveform, which I implemented in C within a fork of \texttt{LALSuite} and used for Bayesian analyses and injection studies (\href{https://doi.org/10.1103/94fx-wnjx}{Phurailatpam et al., 2026}). This work required understanding existing numerical implementations and interfaces and translating analytical calculations into software that can be used in GW data analysis.
+
+With \href{https://pure.ewha.ac.kr/en/persons/chunglee-kim/}{Chunglee Kim} and Jiyun Park, I am modelling the binary black hole merger rate density using the cosmic star-formation history, metallicity-dependent formation efficiency and formation-to-merger delay-time distributions. I also have experience with binary population synthesis using \href{https://compas.science/}{COMPAS}, reproducing results from \href{https://arxiv.org/abs/2405.01623}{Boesky et al. (2024)} (\href{https://docs.google.com/presentation/d/1WBn-nu949xdn9oGZe1GgIlbHsQ_ZBelahJA6aSFyVq0/edit}{journal club presentation}) to assess their applicability to strong-lensing forecasts with \ler.
+
+I would like to bring my experience in end-to-end scientific software development, statistical physics, numerical methods and GW population simulations to \href{https://posydon.org/}{POSYDON}. Alongside contributing to POSYDON development, I intend to use its binary population predictions in my research on BBH merger histories, strong-lensing forecasts with \ler, and joint GW and short GRB populations. My ongoing \href{https://github.com/hemantaph/lensed-GRB-GW-identification/blob/main/paper/main.pdf}{Bayesian search for lensed short GRBs} also relies on detectable population statistics. I would work with the collaboration on its software development priorities. Beyond software development, I intend to promote the use of POSYDON through research visits, seminars and hands-on workshops, as I have done for \ler, helping researchers become familiar with the software and encouraging its use. I would also welcome opportunities to mentor students and support users, building on my previous teaching and research mentoring experience.\\
+
+Thank you for considering my application.\\
+Yours sincerely,\\[2pt]Phurailatpam Hemantakumar
+\end{document}

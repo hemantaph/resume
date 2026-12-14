@@ -1,0 +1,126 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=0.78in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,microtype,amsmath,amssymb,xcolor,hyperref,enumitem,titlesec,fancyhdr}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Phurailatpam Hemantakumar}}
+
+\setlist[itemize]{leftmargin=15pt,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=20pt,itemsep=3pt,topsep=3pt}
+\newcommand{\ler}{\href{https://ler.hemantaph.com/}{\texttt{ler}}}
+\newcommand{\gwsnr}{\href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}}}
+\hypersetup{pdftitle={Software contributions and research interests | POSYDON}}
+\newcommand{\pub}[3]{\item #1. \textit{#2}. #3}
+\newcommand{\arx}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\applicationType}{Software and research statement}
+\usepackage{xcolor,titlesec,fancyhdr}
+\definecolor{accent}{HTML}{28577C}
+\definecolor{links}{HTML}{28577C}
+\hypersetup{colorlinks=true,urlcolor=links,linkcolor=links,citecolor=links}
+\setlength{\parindent}{0pt}
+\linespread{1.03}
+\setlength{\parskip}{3pt}
+\setlength{\headheight}{14pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\titleformat{\section}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{6pt}{2pt}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+
+\newcommand{\location}{}
+\newcommand{\specialty}{}
+\newcommand{\applicant}{Phurailatpam Hemantakumar}
+\newcommand{\profile}{\href{https://hemantaph.com}{\applicant}}
+\newcommand{\separator}{\enspace\textcolor{accent}{\textbar}\enspace}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\profile}
+\fancyhead[R]{\sffamily\small\applicationType}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% The optional field holds contact details specific to the application.
+\newcommand{\applicationHeader}[2][]{%
+  \thispagestyle{plain}
+  \begingroup
+  \linespread{1}\setlength{\parskip}{0pt}
+  \sffamily\raggedright
+  {\fontsize{19}{22}\selectfont\bfseries\profile}\hfill
+  {\fontsize{11}{13}\selectfont\bfseries\color{accent}\applicationType}\par
+  \vspace{3pt}
+  \fontsize{10}{12}\selectfont
+  Department of Physics, The Chinese University of Hong Kong\location\par
+  Member, LIGO--Virgo--KAGRA (LVK) Collaboration\specialty\par
+  \href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\separator
+  \href{https://hemantaph.com}{hemantaph.com}\separator
+  \href{https://github.com/hemantaph}{GitHub}\separator
+  \href{https://orcid.org/0000-0002-0471-3724}{ORCID}#1\par
+  \vspace{4pt}{\color{accent}\hrule height 0.6pt}\vspace{5pt}
+  \if\relax\detokenize{#2}\relax\else
+    {\bfseries #2\par}\vspace{3pt}
+  \fi
+  \endgroup
+}
+
+\setlength{\parskip}{7pt}
+\begin{document}
+\applicationHeader{Software Research Fellow in Gravitational-Wave and Stellar Astrophysics | University of Geneva}
+\section{1. Software contributions: \ler}
+\textbf{Project and motivation.} Lensed gravitational waves (GWs) can probe distant compact binaries, lens populations and cosmology; interpreting them requires reliable rates and population priors that include lensing and detector selection. I lead the development and maintenance of \ler, a publicly available Monte Carlo framework for simulating detectable strongly lensed and unlensed GW populations and event rates (\href{https://doi.org/10.21105/joss.07420}{Phurailatpam et al., 2026}), with \href{https://www.oahannuksela.com/}{Otto Akseli Hannuksela}, \href{https://www.gw.iucaa.in/anupreeta-more/}{Anupreeta More}, \href{https://www.uib.eu/personal/ABjMxOTIyNA}{David Keitel}, \href{https://www.uu.nl/staff/CFFvandenBroeck1}{Chris Van Den Broeck} and other collaborators.
+
+\textbf{Personal contributions.} I developed the source and lens population sampling, optical-depth and rate calculations, numerical cross-sections, semi-analytical lens-equation solver and detector-selection workflow. I maintain the package and documentation, support users and have implemented uncertainty propagation for population hyperparameters and finite Monte Carlo sampling.
+
+\textbf{Key design decision: statistically consistent lensing selection.} In revisiting simulations based on \href{https://arxiv.org/abs/1807.07062}{Haris et al. (2018)} and \href{https://doi.org/10.3847/1538-4357/ac1bb4}{Wierda et al. (2021)}, I identified double application of the strong-lensing condition: weighting source and lens redshifts already conditioned on strong lensing by an SIS cross-section probability again can bias the population and rates. I implemented numerical multiple-imaging cross-sections for elliptical power-law lenses with external shear (EPL+shear), ensuring consistent lens-model assumptions in the optical depth and sampling. This illustrates my mathematical and statistical approach to improving scientific software.
+
+\textbf{Performance.} Modular source, lens and detector interfaces, inverse-transform and importance sampling, and Numba-compiled parallel lensing kernels accelerate the calculations. Our published comparison with compilation and parallelism disabled reports speedups of approximately $180\times$ (unlensed) and $5189\times$ (lensed). After compilation, batches of $10^5$ samples took about 0.3 s and 30 s, respectively, on six cores of an Apple M2 Pro with 16 GB RAM. Repeated batches provide convergence diagnostics.
+
+\textbf{Validation and maintainability.} Unit and integration tests cover sampling, lens and image properties, selection functions and rates, including numerical cross-section comparisons with \texttt{lenstronomy}. Default tests run automatically using GitHub Actions in a locked dependency environment; documentation and contribution guidelines support reproducible use and development.
+
+\textbf{Scientific impact.} As of 14 December 2026, at least 13 papers use or cite \texttt{ler}, including five direct applications and two methodological references. Examples include GW230529 rate estimates (\href{https://doi.org/10.1093/mnras/staf049}{Janquart et al., 2025}), subthreshold searches (\href{https://doi.org/10.1093/mnras/staf874}{Ng et al., 2025}), GW--GRB forecasts (\href{https://doi.org/10.1098/rsta.2024.0127}{More and Phurailatpam, 2025}), repeated-signal localisation (\href{https://arxiv.org/abs/2604.16561}{Li and Hannuksela, 2026}) and diffraction-inference validation (\href{https://arxiv.org/abs/2610.26619}{Lin et al., 2026}). Its statistics support O3 follow-up (\href{https://doi.org/10.1093/mnras/stad2909}{Janquart et al., 2023}) and posterior odds (\href{https://doi.org/10.3847/1538-4357/ae5816}{Hannuksela et al., 2026}); the \href{https://doi.org/10.3847/1538-4357/ae9744}{LVK GWTC-4.0 lensing study} cites the methodology.
+
+\textbf{Links:} \href{https://github.com/hemantaph/ler}{Source code}; \href{https://ler.hemantaph.com/}{documentation and examples}; \href{https://github.com/hemantaph/ler/tree/main/tests}{test suite}; \href{https://github.com/hemantaph/ler/blob/main/.github/workflows/tests.yml}{automated test workflow}; \href{https://github.com/hemantaph/ler/blob/main/CONTRIBUTING.md}{contribution guidelines}.
+\clearpage
+\section{2. Software contributions: \gwsnr}
+\textbf{Project and motivation.} Repeated SNR and detection-probability evaluations are a computational bottleneck in population simulations and hierarchical Bayesian inference with selection effects. With \href{https://www.oahannuksela.com/}{Otto Akseli Hannuksela}, I lead the development of \gwsnr\ (\href{https://doi.org/10.48550/arXiv.2412.09888}{Phurailatpam and Hannuksela, 2024, revised 2026}), designed for both applications and used as the detectability calculator in \ler.
+
+\textbf{Personal contributions.} I developed partial-scaling interpolation, parallel noise-weighted inner-product calculations and neural-network SNR estimation. I implement, validate and optimise the algorithms, maintain the package and provide documentation and user support.
+
+\textbf{Key design decision: partial-scaling interpolation.} For nonspinning and aligned-spin binaries, I factor out the known chirp-mass and effective-distance scaling of the SNR and interpolate the remaining mass- and spin-dependent quantity, avoiding repeated waveform generation and integration. I implemented multidimensional local cubic-Hermite spline interpolation on grids with different point distributions and potentially nonuniform spacing along each axis. Unlike a workflow based on standard SciPy cubic-spline routines, my custom implementation allows just-in-time compilation and multithreaded batch evaluation, improving speed and memory efficiency for these calculations. Numba enables CPU parallelisation, while JAX and Apple MLX support GPU execution. For more complex waveforms, neural-network estimation uses partial scaling to reduce the input dimension from fifteen to five. Direct inner-product recalculation near the detection threshold reduces classification errors.
+
+\textbf{Performance.} With precomputed interpolation grids, our reported best-case GPU benchmark evaluates $10^6$ SNRs in about 0.2 s, approximately $5000\times$ faster than conventional noise-weighted inner-product calculations with Bilby in the reported comparison. This acceleration is configuration-dependent; direct integration remains available for reference calculations and waveforms outside the interpolation assumptions.
+
+\textbf{Validation and maintainability.} The test suite checks interpolation against direct calculations, neural-network methods, computational backends and detection statistics; integration tests cover horizon distances, detectable fractions and BBH rates. Tests run automatically using GitHub Actions. I plan to improve detection-probability calibration using GWTC injection catalogues.
+
+\textbf{Programming practice.} I specialise in parallel numerical computing using Numba, JAX and Apple MLX. I aim to reduce both execution time and memory use while keeping the code readable, with descriptive names, clear interfaces and detailed docstrings. I document the public API, numerical assumptions and usage examples, and pay particular attention to input validation, informative error messages and edge cases. I write and debug code independently of AI tools; when reviewing AI-generated or other existing code, I check the mathematical logic, numerical behaviour and readability, and refactor and test it where needed.
+
+\textbf{Scientific impact.} The package supports selection functions for hierarchical population analysis as well as large GW simulations, including lensing-rate estimates and joint GW--GRB forecasts (\href{https://doi.org/10.1098/rsta.2024.0127}{More and Phurailatpam, 2025}).
+
+\textbf{Links:} \href{https://github.com/hemantaph/gwsnr}{Source code}; \href{https://gwsnr.hemantaph.com/}{documentation and examples}; \href{https://github.com/hemantaph/gwsnr/tree/main/tests}{test suite}; \href{https://github.com/hemantaph/gwsnr/blob/main/.github/workflows/test.yml}{automated test workflow}; \href{https://github.com/hemantaph/gwsnr/blob/main/CONTRIBUTING.md}{contribution guidelines}.
+\clearpage
+\section{3. Research experience}
+My research spans GW lensing statistics, compact-binary populations, eccentric waveform modelling and Bayesian data analysis. My training in theoretical and statistical physics informs the way I approach scientific computing: understand the physical model and its assumptions, develop an appropriate numerical method, and test how the approximations affect the inference or prediction.
+
+\textbf{BBH merger histories and population synthesis.} With \href{https://pure.ewha.ac.kr/en/persons/chunglee-kim/}{Chunglee Kim} and Jiyun Park at Ewha Womans University, I am modelling the binary black hole (BBH) merger rate density using the cosmic star-formation history, accounting for metallicity-dependent formation efficiency and the distribution of delay times between progenitor formation and merger. This work is directly relevant to predicting the rates and population properties of detectable strongly lensed GWs, which preferentially originate from higher redshifts than detectable unlensed GWs. I reproduced results from \href{https://arxiv.org/abs/2405.01623}{Boesky et al. (2024)} using \href{https://compas.science/}{COMPAS} (\href{https://docs.google.com/presentation/d/1WBn-nu949xdn9oGZe1GgIlbHsQ_ZBelahJA6aSFyVq0/edit}{journal club presentation}) with the aim of using the predicted BBH merger rate density for strong-lensing forecasts with \ler. I did not adopt this distribution for the lensing forecasts because it differed substantially from the merger rate density inferred from LVK GWTC population analyses.
+
+\textbf{Multimessenger astronomy.} With \href{https://www.gw.iucaa.in/anupreeta-more/}{Anupreeta More}, we developed forecasts for the detectability of GW counterparts to strongly lensed short GRBs and of GRB counterparts to strongly lensed binary neutron star GW signals (\href{https://doi.org/10.1098/rsta.2024.0127}{More and Phurailatpam, 2025}). With \href{https://www.oahannuksela.com/}{Otto Akseli Hannuksela}, \href{https://astr.site.nthu.edu.tw/p/406-1336-35225,r2556.php?Lang=en}{Albert Kong} and other collaborators, we are developing \href{https://github.com/hemantaph/lensed-GRB-GW-identification/blob/main/paper/main.pdf}{a Bayesian search for lensed short GRBs} that combines population-informed prior odds from \ler\ simulations of detectable lensed and unlensed GRBs with sky localisation, time delays and light-curve evidence.
+
+\textbf{Eccentric waveforms and extension of an existing codebase.} Residual orbital eccentricity probes compact-binary formation channels. With \href{https://iitpkd.ac.in/people/agop}{Achamveedu Gopakumar}, \href{https://research.vu.nl/en/persons/maria-haney/}{Maria Haney}, \href{https://www.kuleuven.be/wieiswie/en/person/00137934}{Tjonnie Li} and Srishti Tiwari, we developed \texttt{TaylorF2Ecck} (\href{https://doi.org/10.1103/94fx-wnjx}{Phurailatpam et al., 2026}), an analytical frequency-domain inspiral approximant for nonspinning binaries with low eccentricity ($e_0<0.1$ at 20 Hz), including leading-order eccentricity corrections through 3PN phase and quadrupolar amplitude. I implemented it in C within a fork of \texttt{LALSuite}, performed Bayesian analyses of GW170817 and GW190425 and injection studies. We found no evidence for measurable eccentricity or detectable effects of periastron advance and additional harmonics in these events. This work required understanding and extending an existing codebase, in addition to developing the analytical waveform.
+
+With Lalit Pathak and \href{https://iitpkd.ac.in/people/agop}{Achamveedu Gopakumar}, we investigated the degeneracy between eccentricity and line-of-sight acceleration in GW190814 (\href{https://doi.org/10.3847/1538-4357/ae9cae}{Pathak et al., 2026}). I contributed waveform implementation, match tests, parameter estimation and interpretation; we found a strong parameter correlation but no significant Bayesian evidence for either effect relative to the baseline model.
+
+I have also mentored undergraduate, M.Sc. and beginning PhD researchers, taught scientific Python and conducted GW data-analysis workshops.
+\clearpage
+\section{4. Research interests and software development within SWISS-ET}
+My interest in this position is the opportunity to contribute to a substantial scientific software project while pursuing research on compact-binary populations and GW astrophysics. \href{https://posydon.org/}{POSYDON} combines detailed stellar and binary-evolution simulations with population synthesis (\href{https://doi.org/10.3847/1538-4365/ac90c1}{Fragos et al., 2023}; \href{https://doi.org/10.3847/1538-4365/adfb78}{Andrews et al., 2025}). Its existing treatment of metallicity, cosmic star formation and transient populations is directly relevant to my current research. I would be interested in pursuing the following directions with Prof. Fragos and the POSYDON collaboration, with the specific development priorities agreed within SWISS-ET.
+
+\textbf{Software development and validation.} I would first familiarise myself with the existing architecture, the simulation grids and interpolation methods, the population-synthesis workflow and the interfaces for transient populations. My experience developing and maintaining \ler\ and \gwsnr, and implementing a waveform within \texttt{LALSuite}, would be useful in identifying numerical and software improvements in an established codebase. I would begin with reproducible benchmarks and tests, examine the numerical and physical assumptions underlying the relevant components, including whether population weights and selection conditions are applied consistently, and work with the developers on focused changes accompanied by validation, documentation and examples. I would be particularly interested in profiling the execution time and memory use of interpolation and population-level calculations, assessing opportunities for parallelisation, and testing how numerical approximations affect predicted rates and distributions. I would work within the project's existing development, review and release practices.
+
+\textbf{BBH merger histories and lensing predictions.} Alongside software development, I intend to actively use POSYDON in my research. I would compare our star-formation-informed merger-history models and GWTC constraints with POSYDON predictions, examining formation efficiencies and delay-time distributions across metallicities. I would use the resulting BBH population models with \ler\ to quantify their effect on the rates and properties of detectable strongly lensed GWs, particularly for the Einstein Telescope, and propagate population uncertainties into lensing forecasts.
+
+\textbf{Detector selection and synthetic GW catalogues.} I would assess POSYDON's existing GW selection calculations and explore complementary SNR and detection-probability estimates from \gwsnr\ for ET detector configurations. I would compare selection functions and validate detectable rates against direct calculations on representative samples, with consistent population and cosmological assumptions. This would also support hierarchical population inference.
+
+\textbf{Multimessenger lensing.} I would use POSYDON compact-binary populations, particularly BNS merger histories, in our GW--short GRB detection forecasts with \ler\ and \gwsnr, together with GRB emission and selection models. This would help test the population assumptions entering our \href{https://github.com/hemantaph/lensed-GRB-GW-identification/blob/main/paper/main.pdf}{Bayesian search for lensed short GRBs} and investigate joint detections of lensed and unlensed GW--GRB systems, including targeted searches for subthreshold GW counterparts.
+
+\textbf{Continuing research and collaboration.} I would continue collaborative eccentric waveform development and its applications, and my LVK lensing commitments, alongside POSYDON development and research within SWISS-ET. I would also welcome opportunities to mentor students and support users.
+\end{document}
