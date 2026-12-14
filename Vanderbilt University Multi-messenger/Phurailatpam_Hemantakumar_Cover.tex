@@ -1,0 +1,92 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.72in,vmargin=0.65in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,microtype,amsmath,amssymb,xcolor,hyperref,enumitem,titlesec,fancyhdr}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Phurailatpam Hemantakumar}}
+
+\setlist[itemize]{leftmargin=15pt,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=20pt,itemsep=3pt,topsep=3pt}
+\newcommand{\ler}{\href{https://ler.hemantaph.com/}{\texttt{ler}}}
+\newcommand{\gwsnr}{\href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}}}
+\hypersetup{pdftitle={Cover letter | VIPER Postdoctoral Fellowship}}
+\newcommand{\applicationType}{Cover letter}
+% Shared application_layout.tex from the repository, inlined for standalone compilation.
+\definecolor{accent}{HTML}{28577C}
+\definecolor{links}{HTML}{28577C}
+\hypersetup{colorlinks=true,urlcolor=links,linkcolor=links,citecolor=links}
+\setlength{\parindent}{0pt}
+\linespread{0.96}
+\setlength{\parskip}{3pt}
+\setlength{\headheight}{14pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\titleformat{\section}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{6pt}{2pt}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+\newcommand{\location}{}
+\newcommand{\specialty}{}
+\newcommand{\applicant}{Phurailatpam Hemantakumar}
+\newcommand{\profile}{\href{https://hemantaph.com}{\applicant}}
+\newcommand{\separator}{\enspace\textcolor{accent}{\textbar}\enspace}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\profile}
+\fancyhead[R]{\sffamily\small\applicationType}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\newcommand{\applicationHeader}[2][]{%
+  \thispagestyle{plain}
+  \begingroup
+  \linespread{1}\setlength{\parskip}{0pt}
+  \sffamily\raggedright
+  {\fontsize{19}{22}\selectfont\bfseries\profile}\hfill
+  {\fontsize{11}{13}\selectfont\bfseries\color{accent}\applicationType}\par
+  \vspace{3pt}
+  \fontsize{10}{12}\selectfont
+  Department of Physics, The Chinese University of Hong Kong\location\par
+  Member, LIGO--Virgo--KAGRA (LVK) Collaboration\specialty\par
+  \href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\separator
+  \href{https://hemantaph.com}{hemantaph.com}\separator
+  \href{https://github.com/hemantaph}{GitHub}\separator
+  \href{https://orcid.org/0000-0002-0471-3724}{ORCID}#1\par
+  \vspace{4pt}{\color{accent}\hrule height 0.6pt}\vspace{5pt}
+  \if\relax\detokenize{#2}\relax\else
+    {\bfseries #2\par}\vspace{3pt}
+  \fi
+  \endgroup
+}
+\linespread{1}
+\setlength{\parskip}{5pt}
+\begin{document}
+\applicationHeader{}
+\thispagestyle{empty}
+\fontsize{11}{12.8}\selectfont
+Selection Committee\hfill 14 December 2026\\
+Department of Physics and Astronomy\\
+Vanderbilt University, Nashville, Tennessee, USA
+
+\textbf{Re: VIPER Postdoctoral Fellowship in Gravitational-Wave Astronomy and Multimessenger Astrophysics}
+
+Dear Prof. Taylor and Members of the Selection Committee,
+
+I am applying for the VIPER Postdoctoral Fellowship at Vanderbilt University. I have completed all PhD requirements in Physics at The Chinese University of Hong Kong under the supervision of \href{https://www.oahannuksela.com/}{Otto Akseli Hannuksela}. Formal degree award is expected on 31 March 2027. My research focuses on strong gravitational-wave (GW) lensing statistics, multimessenger astronomy, compact-binary populations and eccentric waveform modelling. My goal is to use GW and electromagnetic observations to study distant compact binaries and cosmology.
+
+Lensed GWs can probe distant compact binaries, lens populations and cosmology; interpreting them requires reliable rates and population priors that include lensing and detector selection. I lead the development and maintenance of \ler, a Monte Carlo framework for simulating detectable strongly lensed and unlensed GW populations and event rates (\href{https://doi.org/10.21105/joss.07420}{Phurailatpam et al., 2026}). I have implemented numerical lensing cross-sections and the propagation of population uncertainties into rate calculations. At least 13 research papers use or cite \texttt{ler} (14 December 2026). Its statistics support lensing candidate follow-up, subthreshold searches and Bayesian strong-lensing posterior odds; the \href{https://doi.org/10.3847/1538-4357/ae9744}{LVK GWTC-4.0 lensing study} cites its methodology. With Otto, I also lead development of \gwsnr\ for efficient signal-to-noise ratio and detection-probability calculations (\href{https://doi.org/10.48550/arXiv.2412.09888}{Phurailatpam and Hannuksela, 2024, revised 2026}).
+
+With \href{https://www.gw.iucaa.in/anupreeta-more/}{Anupreeta More}, we forecast the detectability of GW counterparts to strongly lensed short gamma-ray bursts (GRBs) and GRB counterparts to strongly lensed binary neutron star GW signals (\href{https://doi.org/10.1098/rsta.2024.0127}{More and Phurailatpam, 2025}).
+
+Since detectable lensed GRBs are rare, observational similarity alone does not establish a high lensing probability. With \href{https://www.oahannuksela.com/}{Otto Akseli Hannuksela}, \href{https://astr.site.nthu.edu.tw/p/406-1336-35225,r2556.php?Lang=en}{Albert Kong} and other collaborators, we are developing and applying \href{https://github.com/hemantaph/lensed-GRB-GW-identification/blob/main/paper/main.pdf}{a Bayesian search for lensed short GRBs}, combining population-informed prior odds from \ler\ simulations with sky localisation, time delays and light-curve evidence to assess the lensing hypothesis for GRBs observed by Fermi-GBM.
+
+With \href{https://pure.ewha.ac.kr/en/persons/chunglee-kim/}{Chunglee Kim} and Jiyun Park, I am modelling the binary black hole (BBH) merger rate density using cosmic star formation, metallicity-dependent formation efficiency and formation-to-merger delays to improve forecasts of detectable strongly lensed GWs.
+
+Residual orbital eccentricity probes compact-binary formation channels. With \href{https://iitpkd.ac.in/people/agop}{Achamveedu Gopakumar} and collaborators, we developed the eccentric inspiral approximant \texttt{TaylorF2Ecck}, which I implemented in a \texttt{LALSuite} fork and used to analyse GW170817 and GW190425 (\href{https://doi.org/10.1103/94fx-wnjx}{Phurailatpam et al., 2026}).
+
+VIPER's research on compact-object populations across GW frequency bands is particularly relevant to my work. I would welcome discussions with \href{https://my.vanderbilt.edu/stephentaylor/}{Stephen Taylor} on Bayesian hypothesis testing and stochastic GW backgrounds, and with \href{https://as.vanderbilt.edu/physics-astronomy/bio/karan-jani/}{Karan Jani} on compact-binary populations and multiband detectability (\href{https://doi.org/10.3847/1538-4357/adad6b}{Ruiz-Rocha et al., 2025}). At Vanderbilt, I would constrain BBH merger histories with GW catalogues, propagate population uncertainties into lensing forecasts and posterior odds, and test cosmological inference from lensed-event counts and time delays. I would also explore Bayesian GW--GRB associations and GRB-guided subthreshold GW searches.
+
+I will continue my LVK/GRASP commitments: ISR-weighted \ler\ work towards GWTC-6 and GWTC-7, including updated rates and population priors for candidate validation and hypothesis testing, and forecasts for four-image systems and sources near caustics; calibration of \gwsnr\ against GWTC injections, extensions to waveform support and computational improvements; and eccentric waveform development and implementation. I would also contribute to student mentoring and GW data-analysis training.
+
+Thank you for considering my application.\\
+Yours sincerely,\\[2pt]Phurailatpam Hemantakumar
+\end{document}

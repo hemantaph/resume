@@ -1,0 +1,89 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,hmargin=0.72in,vmargin=0.65in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{newtxtext,microtype,amsmath,amssymb,xcolor,hyperref,enumitem,titlesec,fancyhdr}
+\hypersetup{colorlinks=true,urlcolor=accent,linkcolor=accent,pdfauthor={Phurailatpam Hemantakumar}}
+
+\setlist[itemize]{leftmargin=15pt,itemsep=2pt,topsep=3pt}
+\setlist[enumerate]{leftmargin=20pt,itemsep=3pt,topsep=3pt}
+\newcommand{\ler}{\href{https://ler.hemantaph.com/}{\texttt{ler}}}
+\newcommand{\gwsnr}{\href{https://gwsnr.hemantaph.com/}{\texttt{gwsnr}}}
+\hypersetup{pdftitle={Professional references | VIPER}}
+\newcommand{\applicationType}{Professional references}
+% Shared application_layout.tex from the repository, inlined for standalone compilation.
+\definecolor{accent}{HTML}{28577C}
+\definecolor{links}{HTML}{28577C}
+\hypersetup{colorlinks=true,urlcolor=links,linkcolor=links,citecolor=links}
+\setlength{\parindent}{0pt}
+\linespread{0.96}
+\setlength{\parskip}{3pt}
+\setlength{\headheight}{14pt}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\titleformat{\section}{\sffamily\bfseries\fontsize{12}{14}\selectfont\color{accent}}{}{0pt}{}
+\titlespacing*{\section}{0pt}{6pt}{2pt}
+\titleformat{\subsection}{\normalsize\bfseries}{}{0pt}{}
+\titlespacing*{\subsection}{0pt}{5pt}{2pt}
+\newcommand{\location}{}
+\newcommand{\specialty}{}
+\newcommand{\applicant}{Phurailatpam Hemantakumar}
+\newcommand{\profile}{\href{https://hemantaph.com}{\applicant}}
+\newcommand{\separator}{\enspace\textcolor{accent}{\textbar}\enspace}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\sffamily\small\profile}
+\fancyhead[R]{\sffamily\small\applicationType}
+\fancyfoot[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[R]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+\newcommand{\applicationHeader}[2][]{%
+  \thispagestyle{plain}
+  \begingroup
+  \linespread{1}\setlength{\parskip}{0pt}
+  \sffamily\raggedright
+  {\fontsize{19}{22}\selectfont\bfseries\profile}\hfill
+  {\fontsize{11}{13}\selectfont\bfseries\color{accent}\applicationType}\par
+  \vspace{3pt}
+  \fontsize{10}{12}\selectfont
+  Department of Physics, The Chinese University of Hong Kong\location\par
+  Member, LIGO--Virgo--KAGRA (LVK) Collaboration\specialty\par
+  \href{mailto:hemantaph@link.cuhk.edu.hk}{hemantaph@link.cuhk.edu.hk}\separator
+  \href{https://hemantaph.com}{hemantaph.com}\separator
+  \href{https://github.com/hemantaph}{GitHub}\separator
+  \href{https://orcid.org/0000-0002-0471-3724}{ORCID}#1\par
+  \vspace{4pt}{\color{accent}\hrule height 0.6pt}\vspace{5pt}
+  \if\relax\detokenize{#2}\relax\else
+    {\bfseries #2\par}\vspace{3pt}
+  \fi
+  \endgroup
+}
+\linespread{1}
+\setlength{\parskip}{8pt}
+\begin{document}
+\applicationHeader{VIPER Postdoctoral Fellowship, Vanderbilt University}
+\thispagestyle{empty}
+\setlength{\parskip}{6pt}
+\section*{Professional references}
+
+\textbf{\href{https://www.oahannuksela.com/}{Otto Akseli Hannuksela}}\\
+PhD supervisor and scientific software collaborator\\
+Department of Physics, The Chinese University of Hong Kong\\
+Hong Kong\\
+Email: \href{mailto:oahannuksela@cuhk.edu.hk}{oahannuksela@cuhk.edu.hk}\\
+Office: +852 3943 6124
+
+\vspace{12pt}
+\textbf{\href{https://www.kuleuven.be/wieiswie/en/person/00137934}{Tjonnie Li}}\\
+Research collaborator\\
+KU Leuven, Belgium\\
+Email: \href{mailto:tjonnie.li@kuleuven.be}{tjonnie.li@kuleuven.be}\\
+Office: +32 16 37 42 78
+
+\vspace{12pt}
+\textbf{\href{https://iitpkd.ac.in/people/agop}{Achamveedu Gopakumar}}\\
+Research collaborator\\
+Department of Astronomy and Astrophysics, Tata Institute of Fundamental Research\\
+Mumbai, India\\
+Email: \href{mailto:gopu@tifr.res.in}{gopu@tifr.res.in}\\
+Office: +91 22 2278 2677
+\end{document}
